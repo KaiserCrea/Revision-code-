@@ -1,0 +1,1567 @@
+[
+  {
+    "id": "q001",
+    "theme": "Circulation et priorités",
+    "scene": "cross-right",
+    "text": "Aucun panneau ni feu. Je suis la voiture bleue. La voiture orange arrive à ma droite. Que faire ?",
+    "options": [
+      "Passer en premier",
+      "Laisser passer la voiture orange",
+      "Klaxonner pour passer"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Sans signalisation particulière, je cède le passage au véhicule venant de droite."
+  },
+  {
+    "id": "q002",
+    "theme": "Circulation et priorités",
+    "scene": "cross-left",
+    "text": "Aucun panneau ni feu. Je suis la voiture bleue. La voiture orange arrive de ma gauche. Quelle règle s’applique ?",
+    "options": [
+      "Je bénéficie de la priorité à droite",
+      "Je dois toujours céder à gauche",
+      "Je reste prudent avant de passer"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Le véhicule orange doit céder à sa droite. Je vérifie néanmoins qu’il me laisse passer."
+  },
+  {
+    "id": "q003",
+    "theme": "Circulation et priorités",
+    "scene": "stop",
+    "text": "Au STOP, la route est dégagée. Que dois-je faire ?",
+    "options": [
+      "Ralentir seulement",
+      "Immobiliser complètement le véhicule",
+      "Vérifier la circulation avant de repartir"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Le STOP impose un arrêt complet à la ligne, même si aucun véhicule ne circule."
+  },
+  {
+    "id": "q004",
+    "theme": "Circulation et priorités",
+    "scene": "yield",
+    "text": "Je rencontre un cédez-le-passage. Personne ne circule sur la route abordée.",
+    "options": [
+      "Je dois obligatoirement m’arrêter",
+      "Je peux m’engager sans arrêt si c’est sûr",
+      "Je dois contrôler les deux côtés"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Le cédez-le-passage impose de laisser la priorité, pas un arrêt systématique."
+  },
+  {
+    "id": "q005",
+    "theme": "Circulation et priorités",
+    "scene": "round",
+    "text": "Je suis la voiture bleue et j’entre dans un carrefour à sens giratoire.",
+    "options": [
+      "Je cède aux véhicules déjà engagés",
+      "Les véhicules engagés doivent me céder le passage",
+      "J’adapte mon allure"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "La circulation sur l’anneau est prioritaire sur les véhicules entrants."
+  },
+  {
+    "id": "q006",
+    "theme": "Circulation et priorités",
+    "scene": "light-red",
+    "text": "Le feu est rouge, la route est libre.",
+    "options": [
+      "Je franchis le feu",
+      "Je m’arrête avant la ligne",
+      "Je passe si je tourne à droite sans signal spécial"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le feu rouge impose l’arrêt avant la ligne d’effet du signal."
+  },
+  {
+    "id": "q007",
+    "theme": "Circulation et priorités",
+    "scene": "light-orange",
+    "text": "Le feu passe à l’orange fixe et je peux m’arrêter sans danger.",
+    "options": [
+      "Je m’arrête",
+      "J’accélère",
+      "Je passe car le feu n’est pas rouge"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le jaune fixe impose l’arrêt sauf si celui-ci ne peut plus être effectué dans des conditions de sécurité suffisantes."
+  },
+  {
+    "id": "q008",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "text": "Le feu est vert, mais l’intersection est encombrée et je risque de la bloquer.",
+    "options": [
+      "Je m’engage quand même",
+      "J’attends avant l’intersection",
+      "Je klaxonne pour dégager le passage"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Même au vert, il ne faut pas s’engager si l’on risque d’immobiliser le véhicule dans l’intersection."
+  },
+  {
+    "id": "q009",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "text": "Je sors d’un parking privé pour rejoindre la route.",
+    "options": [
+      "Je suis prioritaire si je viens de droite",
+      "Je cède aux usagers de la route",
+      "Je m’engage à allure réduite"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "En sortant d’un accès privé ou parking, je dois céder le passage et m’engager sans danger."
+  },
+  {
+    "id": "q010",
+    "theme": "Circulation et priorités",
+    "scene": "rail",
+    "text": "Un feu rouge clignote à un passage à niveau. La barrière est encore levée.",
+    "options": [
+      "Je passe rapidement",
+      "Je m’arrête",
+      "J’attends la fin du signal avant de repartir"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Le rouge clignotant interdit le franchissement, indépendamment de la position de la barrière."
+  },
+  {
+    "id": "q011",
+    "theme": "Circulation et priorités",
+    "scene": "solid",
+    "text": "Une ligne continue sépare les deux sens. Je veux dépasser une voiture lente.",
+    "options": [
+      "Je franchis la ligne",
+      "Je reste derrière si le dépassement exige de franchir la ligne",
+      "Je klaxonne pour qu’elle accélère"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le franchissement de la ligne continue est interdit dans ce cas."
+  },
+  {
+    "id": "q012",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "text": "Sur autoroute, j’ai terminé mon dépassement et la voie de droite est libre.",
+    "options": [
+      "Je reste au milieu",
+      "Je me rabats à droite après contrôle",
+      "Je contrôle rétroviseurs et angle mort"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "La circulation normale se fait à droite ; le changement de voie exige contrôle et signalisation."
+  },
+  {
+    "id": "q013",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "text": "Je veux changer de voie. Le clignotant est activé.",
+    "options": [
+      "Le clignotant me donne la priorité",
+      "Je vérifie mon angle mort",
+      "Je cède aux véhicules déjà sur la voie"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Le clignotant informe, il ne confère pas de priorité."
+  },
+  {
+    "id": "q014",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "text": "Je tourne à gauche et une voiture arrive en sens inverse tout droit.",
+    "options": [
+      "Je la laisse passer",
+      "Je coupe sa trajectoire",
+      "Je vérifie aussi les autres usagers"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "En tournant à gauche, je cède aux véhicules venant en sens inverse et je contrôle les autres trajectoires."
+  },
+  {
+    "id": "q015",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "text": "Une ambulance du SAMU annonce son approche avec ses avertisseurs spéciaux.",
+    "options": [
+      "Je facilite son passage sans créer de danger",
+      "Je continue comme si de rien n’était",
+      "Je franchis automatiquement un feu rouge"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Il faut céder le passage aux véhicules prioritaires sans mettre les autres usagers en danger."
+  },
+  {
+    "id": "q016",
+    "theme": "Signalisation",
+    "scene": "sign-noentry",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Entrée interdite dans ce sens",
+      "Stationnement interdit",
+      "Route réservée aux voitures"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le disque rouge avec barre blanche indique le sens interdit."
+  },
+  {
+    "id": "q017",
+    "theme": "Signalisation",
+    "scene": "sign-speed50",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Vitesse minimale de 50 km/h",
+      "Vitesse maximale de 50 km/h",
+      "Distance de 50 m"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un cercle bordé de rouge portant un nombre indique une limitation maximale de vitesse."
+  },
+  {
+    "id": "q018",
+    "theme": "Signalisation",
+    "scene": "sign-priority",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Route prioritaire",
+      "Fin de route prioritaire",
+      "Danger de chaussée glissante"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le losange jaune bordé de blanc signale une route prioritaire."
+  },
+  {
+    "id": "q019",
+    "theme": "Signalisation",
+    "scene": "sign-endpriority",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Début de route prioritaire",
+      "Fin du caractère prioritaire de la route",
+      "Interdiction de tourner"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le losange barré annonce la fin du caractère prioritaire."
+  },
+  {
+    "id": "q020",
+    "theme": "Signalisation",
+    "scene": "sign-nopark",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Stationnement interdit",
+      "Arrêt et stationnement interdits",
+      "Sens interdit"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le disque bleu bordé de rouge avec une barre rouge interdit le stationnement."
+  },
+  {
+    "id": "q021",
+    "theme": "Signalisation",
+    "scene": "sign-nostop",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Arrêt et stationnement interdits",
+      "Stationnement autorisé",
+      "Arrêt obligatoire"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Deux barres rouges en croix interdisent arrêt et stationnement."
+  },
+  {
+    "id": "q022",
+    "theme": "Signalisation",
+    "scene": "sign-danger",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Chaussée glissante",
+      "Passage à niveau",
+      "Autre danger"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Le triangle avec point d’exclamation annonce un danger non spécifié, parfois précisé par un panonceau."
+  },
+  {
+    "id": "q023",
+    "theme": "Signalisation",
+    "scene": "sign-direction",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Direction obligatoire vers la droite",
+      "Virage dangereux à droite",
+      "Priorité à droite"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La flèche blanche dans le disque bleu impose la direction indiquée."
+  },
+  {
+    "id": "q024",
+    "theme": "Signalisation",
+    "scene": "sign-speed30",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Limitation à 30 km/h",
+      "Vitesse conseillée de 30 km/h",
+      "Fin de limitation"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le disque de prescription impose de ne pas dépasser 30 km/h."
+  },
+  {
+    "id": "q025",
+    "theme": "Signalisation",
+    "scene": "sign-bicycle",
+    "text": "Que signifie ce panneau ?",
+    "options": [
+      "Piste ou bande obligatoire pour les cycles sans side-car ni remorque",
+      "Cyclistes interdits",
+      "Stationnement réservé aux cycles"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le disque bleu portant un vélo indique une piste ou bande obligatoire pour les cycles concernés."
+  },
+  {
+    "id": "q026",
+    "theme": "Signalisation",
+    "scene": "stop",
+    "text": "Le panneau STOP est présent mais la ligne au sol est effacée.",
+    "options": [
+      "Je marque l’arrêt à la limite de la chaussée abordée",
+      "Je ne m’arrête pas",
+      "Je me fie uniquement au marquage"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "En absence de ligne, l’arrêt se fait à la limite de la chaussée abordée."
+  },
+  {
+    "id": "q027",
+    "theme": "Signalisation",
+    "scene": "",
+    "text": "Un agent réglant la circulation me fait signe de passer alors que le feu est rouge.",
+    "options": [
+      "Je suis les indications de l’agent",
+      "Je suis uniquement le feu",
+      "Je passe en vérifiant que la voie est sûre"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Les indications d’un agent prévalent sur les feux et la signalisation."
+  },
+  {
+    "id": "q028",
+    "theme": "Vitesse et distances",
+    "scene": "motorway",
+    "text": "Je circule sur une autoroute normalement limitée à 130 km/h, par temps sec, avec un permis non probatoire. Quelle vitesse maximale ? ",
+    "options": [
+      "110 km/h",
+      "130 km/h",
+      "150 km/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La limite générale est 130 km/h dans ces conditions."
+  },
+  {
+    "id": "q029",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "text": "Je circule sur une autoroute normalement limitée à 130 km/h, sous la pluie. Quelle vitesse maximale ? ",
+    "options": [
+      "130 km/h",
+      "110 km/h",
+      "150 km/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Sous la pluie, la limite est abaissée à 110 km/h sur une autoroute normalement limitée à 130."
+  },
+  {
+    "id": "q030",
+    "theme": "Vitesse et distances",
+    "scene": "motorway",
+    "text": "Je circule sur une autoroute normalement limitée à 130 km/h, avec un permis probatoire, par temps sec. Quelle vitesse maximale ? ",
+    "options": [
+      "130 km/h",
+      "110 km/h",
+      "150 km/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La limite applicable au permis probatoire est 110 km/h sur une autoroute normalement à 130."
+  },
+  {
+    "id": "q031",
+    "theme": "Vitesse et distances",
+    "scene": "fog",
+    "text": "Je circule sur une autoroute où la visibilité est de 40 mètres. Quelle vitesse maximale ? ",
+    "options": [
+      "110 km/h",
+      "50 km/h",
+      "150 km/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Lorsque la visibilité est inférieure à 50 m, la vitesse maximale est 50 km/h sur toutes les routes."
+  },
+  {
+    "id": "q032",
+    "theme": "Vitesse et distances",
+    "scene": "road",
+    "text": "Je circule en agglomération, sans signalisation imposant une autre limite. Quelle vitesse maximale ? ",
+    "options": [
+      "70 km/h",
+      "50 km/h",
+      "150 km/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La limitation générale en agglomération est de 50 km/h."
+  },
+  {
+    "id": "q033",
+    "theme": "Vitesse et distances",
+    "scene": "lanes",
+    "text": "Je circule sur une route à deux chaussées séparées par un terre-plein central, par temps sec, permis non probatoire, sans limitation locale inférieure. Quelle vitesse maximale ? ",
+    "options": [
+      "130 km/h",
+      "110 km/h",
+      "150 km/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La limite générale de ce type de route est 110 km/h."
+  },
+  {
+    "id": "q034",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "text": "Je circule sur une route à deux chaussées séparées par un terre-plein central, normalement à 110 km/h, sous la pluie. Quelle vitesse maximale ? ",
+    "options": [
+      "110 km/h",
+      "100 km/h",
+      "150 km/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Sur cette route, la pluie abaisse la limite à 100 km/h."
+  },
+  {
+    "id": "q035",
+    "theme": "Vitesse et distances",
+    "scene": "road",
+    "text": "Je circule hors agglomération, sur une route bidirectionnelle sans séparateur central ni limitation locale différente, à une voie par sens. Quelle vitesse maximale ? ",
+    "options": [
+      "110 km/h",
+      "80 km/h",
+      "150 km/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La limite générale est 80 km/h ; certaines sections sont soumises à des limites particulières."
+  },
+  {
+    "id": "q036",
+    "theme": "Vitesse et distances",
+    "scene": "following",
+    "text": "Quel intervalle minimal dois-je normalement garder derrière le véhicule qui précède ?",
+    "options": [
+      "Une demi-seconde",
+      "Deux secondes",
+      "Un mètre"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La distance minimale correspond au trajet parcouru pendant au moins deux secondes."
+  },
+  {
+    "id": "q037",
+    "theme": "Vitesse et distances",
+    "scene": "following",
+    "text": "À 90 km/h, quelle distance représente deux secondes ?",
+    "options": [
+      "25 m",
+      "50 m",
+      "90 m"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "90 km/h = 25 m/s, soit 50 m en deux secondes."
+  },
+  {
+    "id": "q038",
+    "theme": "Vitesse et distances",
+    "scene": "following",
+    "text": "À 130 km/h, quelle distance représente environ deux secondes ?",
+    "options": [
+      "36 m",
+      "72 m",
+      "130 m"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "130 ÷ 3,6 ≈ 36 m/s. Deux secondes représentent environ 72 m."
+  },
+  {
+    "id": "q039",
+    "theme": "Vitesse et distances",
+    "scene": "rain",
+    "text": "La chaussée est mouillée. Pour réduire le risque de collision, je dois :",
+    "options": [
+      "Augmenter les distances",
+      "Réduire mon allure si nécessaire",
+      "Freiner systématiquement très fort"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "L’adhérence diminue sur chaussée mouillée ; il faut anticiper et augmenter les marges."
+  },
+  {
+    "id": "q040",
+    "theme": "Vitesse et distances",
+    "scene": "road",
+    "text": "Si je double ma vitesse, à adhérence identique, la distance de freinage est approximativement :",
+    "options": [
+      "Multipliée par deux",
+      "Multipliée par quatre",
+      "Inchangée"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La distance de freinage varie approximativement avec le carré de la vitesse."
+  },
+  {
+    "id": "q041",
+    "theme": "Vitesse et distances",
+    "scene": "road",
+    "text": "À 72 km/h, en une seconde de réaction, je parcours :",
+    "options": [
+      "20 m",
+      "72 m",
+      "2 m"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "72 km/h = 20 m/s. Je parcours donc 20 mètres avant de commencer à freiner si je réagis en une seconde."
+  },
+  {
+    "id": "q042",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "Avec un permis probatoire, à partir de quel taux d’alcool sanguin est-il interdit de conduire ?",
+    "options": [
+      "0,2 g/L",
+      "0,5 g/L",
+      "0,8 g/L"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le seuil d’interdiction est 0,2 g/L pour un permis probatoire."
+  },
+  {
+    "id": "q043",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "Avec un permis classique, quel est le seuil général d’interdiction lié à l’alcool dans le sang ?",
+    "options": [
+      "0,2 g/L",
+      "0,5 g/L",
+      "1 g/L"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le seuil général est 0,5 g/L de sang, hors régimes particuliers."
+  },
+  {
+    "id": "q044",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "J’ai consommé du cannabis. Puis-je conduire si je me sens en forme ?",
+    "options": [
+      "Oui si je bois de l’eau",
+      "Non, le ressenti ne suffit pas",
+      "Oui si je conduis lentement"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Conduire après usage de stupéfiants est interdit ; le ressenti ne mesure pas l’aptitude."
+  },
+  {
+    "id": "q045",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "Je suis arrêté à un feu rouge. Puis-je tenir mon téléphone en main pour lire un message ?",
+    "options": [
+      "Oui",
+      "Non",
+      "Oui si le frein à main est serré"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’interdiction du téléphone tenu en main s’applique pendant la circulation, y compris au feu."
+  },
+  {
+    "id": "q046",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "Puis-je conduire avec un écouteur audio dans une oreille ?",
+    "options": [
+      "Oui si une seule oreille",
+      "Non",
+      "Oui sur autoroute seulement"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les dispositifs émettant du son portés à l’oreille sont interdits au volant, hors dispositifs correcteurs de surdité."
+  },
+  {
+    "id": "q047",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "Je bâille, mes paupières deviennent lourdes.",
+    "options": [
+      "Je m’arrête dans un endroit sûr pour me reposer",
+      "J’ouvre la fenêtre et continue sans pause",
+      "Je monte le volume de la radio"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La somnolence impose une vraie pause et du repos."
+  },
+  {
+    "id": "q048",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "Sur un long trajet, quelle fréquence de pause est recommandée ?",
+    "options": [
+      "Environ toutes les deux heures",
+      "Toutes les six heures",
+      "Seulement à l’arrivée"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Une pause au moins toutes les deux heures est recommandée, plus tôt si la fatigue apparaît."
+  },
+  {
+    "id": "q049",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "Un médicament porte un pictogramme rouge de niveau 3 pour la conduite.",
+    "options": [
+      "Je conduis si je me sens bien",
+      "Je ne conduis pas et je demande l’avis d’un médecin avant la reprise",
+      "Je double la dose le soir"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le niveau 3 indique un danger majeur pour la conduite."
+  },
+  {
+    "id": "q050",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "Le café permet-il d’éliminer l’alcool plus rapidement ?",
+    "options": [
+      "Oui",
+      "Non",
+      "Seulement avec de l’eau"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le café ne fait pas baisser l’alcoolémie ; il faut du temps."
+  },
+  {
+    "id": "q051",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "text": "Le stress et la colère au volant peuvent :",
+    "options": [
+      "Réduire l’attention",
+      "Favoriser les décisions risquées",
+      "Améliorer systématiquement les réflexes"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Le stress et la colère peuvent dégrader l’analyse et la maîtrise des décisions."
+  },
+  {
+    "id": "q052",
+    "theme": "Autres usagers",
+    "scene": "pedestrian",
+    "text": "Un piéton manifeste clairement son intention de traverser.",
+    "options": [
+      "Je cède le passage",
+      "Je klaxonne pour qu’il attende",
+      "Je m’arrête si nécessaire"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Je dois céder le passage au piéton manifestant clairement son intention de traverser."
+  },
+  {
+    "id": "q053",
+    "theme": "Autres usagers",
+    "scene": "cycle",
+    "text": "En agglomération, je dépasse un cycliste. Quel écart latéral minimal dois-je respecter ?",
+    "options": [
+      "50 cm",
+      "1 m",
+      "1,5 m"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’écart minimal légal est 1 m en agglomération."
+  },
+  {
+    "id": "q054",
+    "theme": "Autres usagers",
+    "scene": "cycle",
+    "text": "Hors agglomération, je dépasse un cycliste. Quel écart latéral minimal ?",
+    "options": [
+      "1,5 m",
+      "50 cm",
+      "1 m"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’écart minimal légal est 1,5 m hors agglomération."
+  },
+  {
+    "id": "q055",
+    "theme": "Autres usagers",
+    "scene": "cycle",
+    "text": "Je ne peux pas dépasser un cycliste en respectant l’écart latéral minimal.",
+    "options": [
+      "Je le dépasse quand même",
+      "Je patiente derrière à distance suffisante",
+      "Je le serre pour qu’il s’écarte"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Il faut attendre que le dépassement soit possible sans danger."
+  },
+  {
+    "id": "q056",
+    "theme": "Autres usagers",
+    "scene": "truck",
+    "text": "Je roule à droite d’un poids lourd qui pourrait tourner à droite.",
+    "options": [
+      "Je reste à côté",
+      "Je me maintiens hors de son angle mort",
+      "J’anticipe son déport"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Les poids lourds ont des angles morts importants et peuvent avoir besoin de déport pour tourner."
+  },
+  {
+    "id": "q057",
+    "theme": "Autres usagers",
+    "scene": "",
+    "text": "Un enfant joue près de la chaussée.",
+    "options": [
+      "Je ralentis",
+      "Je me prépare à freiner",
+      "Je conserve mon allure sans vigilance particulière"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Un enfant peut surgir de façon imprévisible ; il faut adapter l’allure et anticiper."
+  },
+  {
+    "id": "q058",
+    "theme": "Autres usagers",
+    "scene": "",
+    "text": "En agglomération, un autobus quitte son arrêt signalé.",
+    "options": [
+      "Je ralentis et, si nécessaire, m’arrête pour le laisser repartir",
+      "J’accélère pour le bloquer",
+      "Je le force à rester à l’arrêt"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "En agglomération, je facilite le départ des transports en commun de leurs arrêts signalés."
+  },
+  {
+    "id": "q059",
+    "theme": "Autres usagers",
+    "scene": "",
+    "text": "Avant d’ouvrir ma portière côté circulation :",
+    "options": [
+      "Je regarde derrière",
+      "Je vérifie qu’aucun cycliste n’arrive",
+      "Je l’ouvre sans contrôler"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "L’ouverture d’une portière ne doit pas créer de danger pour les autres usagers."
+  },
+  {
+    "id": "q060",
+    "theme": "Route et conditions difficiles",
+    "scene": "fog",
+    "text": "Par brouillard épais, quels feux peuvent être utilisés en complément des feux de croisement ?",
+    "options": [
+      "Feux de brouillard avant",
+      "Feux de brouillard arrière",
+      "Feux de route systématiquement"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Les antibrouillards avant et arrière peuvent être utilisés en cas de brouillard. Les feux de route peuvent éblouir par réflexion."
+  },
+  {
+    "id": "q061",
+    "theme": "Route et conditions difficiles",
+    "scene": "rain",
+    "text": "En forte pluie, quels feux antibrouillard puis-je utiliser ?",
+    "options": [
+      "Avant",
+      "Arrière",
+      "Avant et arrière obligatoirement"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les antibrouillards avant sont autorisés sous forte pluie, contrairement aux arrière."
+  },
+  {
+    "id": "q062",
+    "theme": "Route et conditions difficiles",
+    "scene": "night",
+    "text": "De nuit, sur une route non éclairée, un véhicule arrive en face.",
+    "options": [
+      "Je garde les feux de route",
+      "Je passe en feux de croisement",
+      "J’éteins tous les feux"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Il faut éviter d’éblouir les autres usagers et utiliser les feux de croisement."
+  },
+  {
+    "id": "q063",
+    "theme": "Route et conditions difficiles",
+    "scene": "rain",
+    "text": "Ma voiture commence à aquaplaner.",
+    "options": [
+      "Je relâche progressivement l’accélérateur",
+      "Je donne un coup de volant brusque",
+      "J’évite les freinages brutaux"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Des gestes doux favorisent la récupération de l’adhérence."
+  },
+  {
+    "id": "q064",
+    "theme": "Route et conditions difficiles",
+    "scene": "fog",
+    "text": "Dans le brouillard, je vois mal la route.",
+    "options": [
+      "Je suis de près les feux arrière du véhicule devant",
+      "Je réduis ma vitesse",
+      "J’augmente les distances"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Une faible visibilité exige une vitesse réduite et de plus grandes marges."
+  },
+  {
+    "id": "q065",
+    "theme": "Route et conditions difficiles",
+    "scene": "road",
+    "text": "Sur une chaussée potentiellement verglacée, je dois :",
+    "options": [
+      "Accélérer et freiner brusquement",
+      "Conduire avec des gestes souples",
+      "Augmenter mes distances"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Sur une chaussée glissante, limiter les actions brutales réduit le risque de perte d’adhérence."
+  },
+  {
+    "id": "q066",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "text": "Je viens de manquer ma sortie d’autoroute.",
+    "options": [
+      "Je recule sur la bande d’arrêt d’urgence",
+      "Je continue jusqu’à la prochaine sortie",
+      "Je fais demi-tour"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La marche arrière et le demi-tour sur autoroute sont interdits et extrêmement dangereux."
+  },
+  {
+    "id": "q067",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "text": "Sur une voie d’insertion autoroutière, qui a priorité ?",
+    "options": [
+      "Les véhicules déjà sur l’autoroute",
+      "Moi, car la voie se termine",
+      "Le véhicule le plus rapide"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les véhicules qui s’insèrent doivent céder aux véhicules déjà sur l’autoroute."
+  },
+  {
+    "id": "q068",
+    "theme": "Arrêt et stationnement",
+    "scene": "sign-nopark",
+    "text": "Je rencontre ce panneau seul. Puis-je immobiliser brièvement le véhicule pour déposer un passager, sans gêner ?",
+    "options": [
+      "Oui, en respectant les règles de l’arrêt",
+      "Non, tout arrêt est interdit",
+      "Oui, même en quittant le véhicule longtemps"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le stationnement est interdit, mais l’arrêt bref reste possible si aucune autre règle ne l’interdit."
+  },
+  {
+    "id": "q069",
+    "theme": "Arrêt et stationnement",
+    "scene": "sign-nostop",
+    "text": "Ce panneau est présent. Puis-je m’arrêter pour déposer un passager ?",
+    "options": [
+      "Oui",
+      "Non",
+      "Oui avec les feux de détresse"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le panneau interdit aussi l’arrêt ; les feux de détresse ne donnent pas de dérogation."
+  },
+  {
+    "id": "q070",
+    "theme": "Arrêt et stationnement",
+    "scene": "pedestrian",
+    "text": "Puis-je stationner sur un passage piéton si je laisse assez de place ?",
+    "options": [
+      "Oui",
+      "Non",
+      "Oui pour deux minutes"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’arrêt et le stationnement sur un passage piéton sont interdits."
+  },
+  {
+    "id": "q071",
+    "theme": "Arrêt et stationnement",
+    "scene": "cycle",
+    "text": "Puis-je stationner sur une bande cyclable pour aller chercher du pain ?",
+    "options": [
+      "Oui avec les feux de détresse",
+      "Non",
+      "Oui si aucun cycliste n’est visible"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les bandes cyclables doivent rester libres."
+  },
+  {
+    "id": "q072",
+    "theme": "Arrêt et stationnement",
+    "scene": "",
+    "text": "La bande d’arrêt d’urgence est libre. Puis-je m’y arrêter pour téléphoner ?",
+    "options": [
+      "Oui",
+      "Non, elle est réservée aux situations d’urgence",
+      "Oui si je reste dans la voiture"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La bande d’arrêt d’urgence ne doit pas servir à un arrêt de convenance."
+  },
+  {
+    "id": "q073",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "text": "Quand contrôler la pression des pneus de préférence ?",
+    "options": [
+      "À froid",
+      "Juste après un long trajet rapide",
+      "Uniquement quand un pneu est crevé"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La pression recommandée se contrôle de préférence à froid, selon le constructeur."
+  },
+  {
+    "id": "q074",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "text": "Quelle profondeur minimale de sculpture est exigée pour un pneu de voiture dans les rainures principales ?",
+    "options": [
+      "1,6 mm",
+      "0,5 mm",
+      "5 mm"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le minimum réglementaire est 1,6 mm dans les rainures principales."
+  },
+  {
+    "id": "q075",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "text": "Le voyant rouge de pression d’huile moteur s’allume en roulant.",
+    "options": [
+      "Je continue jusqu’à la prochaine révision",
+      "Je m’arrête en sécurité et coupe le moteur",
+      "J’accélère"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Une perte de pression d’huile peut rapidement endommager le moteur."
+  },
+  {
+    "id": "q076",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "text": "À quoi sert principalement l’ABS ?",
+    "options": [
+      "Limiter le blocage des roues au freinage",
+      "Garantir un freinage plus court sur tous les sols",
+      "Aider à conserver la capacité de diriger"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "L’ABS limite le blocage ; il ne garantit pas une distance plus courte dans toutes les situations."
+  },
+  {
+    "id": "q077",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "text": "Le gilet de haute visibilité doit être :",
+    "options": [
+      "Facilement accessible",
+      "Rangé uniquement sous les bagages",
+      "Porté lorsque je quitte un véhicule immobilisé constituant un danger"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Le gilet doit être accessible et porté lors de la sortie du véhicule en situation dangereuse."
+  },
+  {
+    "id": "q078",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "text": "Le pare-brise est embué avant le départ.",
+    "options": [
+      "Je désembue avant de partir",
+      "Je roule en regardant par une petite zone",
+      "Je règle la ventilation adaptée"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Une visibilité suffisante est indispensable avant de partir."
+  },
+  {
+    "id": "q079",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "text": "Les rétroviseurs et le siège se règlent de préférence :",
+    "options": [
+      "Avant de prendre la route",
+      "En plein virage",
+      "Uniquement au premier contrôle technique"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les réglages avant le départ évitent les distractions et améliorent la visibilité."
+  },
+  {
+    "id": "q080",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "text": "Le contrôle technique dispense-t-il de vérifier régulièrement l’état des pneus ?",
+    "options": [
+      "Oui",
+      "Non",
+      "Oui pendant un an"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le conducteur reste responsable de l’état du véhicule entre les contrôles."
+  },
+  {
+    "id": "q081",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "text": "Le voyant rouge de température moteur s’allume.",
+    "options": [
+      "Je m’arrête en sécurité",
+      "J’ouvre immédiatement le bouchon de liquide brûlant",
+      "Je laisse refroidir et fais contrôler le véhicule"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "La surchauffe impose l’arrêt ; ouvrir un circuit chaud peut causer des brûlures."
+  },
+  {
+    "id": "q082",
+    "theme": "Passagers et installation",
+    "scene": "",
+    "text": "Un passager adulte est installé à l’arrière, sur un siège équipé d’une ceinture.",
+    "options": [
+      "Il doit attacher sa ceinture",
+      "Il est dispensé à faible vitesse",
+      "Il doit la garder pendant le trajet"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "La ceinture est obligatoire à l’avant comme à l’arrière sur les sièges équipés, sauf dérogation particulière."
+  },
+  {
+    "id": "q083",
+    "theme": "Passagers et installation",
+    "scene": "",
+    "text": "En règle générale, un enfant de 5 ans doit être installé :",
+    "options": [
+      "À l’arrière, dans un siège homologué adapté",
+      "Sur les genoux d’un adulte",
+      "Sans retenue sur une banquette"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Avant 10 ans, l’enfant doit en principe être à l’arrière avec un dispositif adapté."
+  },
+  {
+    "id": "q084",
+    "theme": "Passagers et installation",
+    "scene": "",
+    "text": "Un siège enfant dos à la route est installé légalement à l’avant.",
+    "options": [
+      "L’airbag frontal passager doit être désactivé",
+      "L’airbag doit rester actif",
+      "Aucune précaution particulière"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un airbag frontal actif peut gravement blesser un enfant installé dos à la route."
+  },
+  {
+    "id": "q085",
+    "theme": "Passagers et installation",
+    "scene": "",
+    "text": "Je charge des bagages lourds.",
+    "options": [
+      "Je les arrime correctement",
+      "Je les laisse libres sur la plage arrière",
+      "Je place les plus lourds bas dans le coffre"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Les objets libres peuvent devenir des projectiles en cas de freinage ou de choc."
+  },
+  {
+    "id": "q086",
+    "theme": "Passagers et installation",
+    "scene": "",
+    "text": "L’appuie-tête bien réglé contribue à :",
+    "options": [
+      "Limiter les blessures cervicales",
+      "Remplacer la ceinture",
+      "Protéger lors d’un choc arrière"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "L’appuie-tête aide à limiter le mouvement de la tête et du cou en cas de choc."
+  },
+  {
+    "id": "q087",
+    "theme": "Premiers secours",
+    "scene": "",
+    "text": "Je découvre un accident. Quel ordre général respecter ?",
+    "options": [
+      "Protéger, alerter, secourir",
+      "Secourir, partir, alerter",
+      "Filmer, alerter, repartir"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Il faut éviter un suraccident, appeler les secours puis porter assistance selon ses capacités."
+  },
+  {
+    "id": "q088",
+    "theme": "Premiers secours",
+    "scene": "",
+    "text": "Quel numéro d’urgence est utilisable dans toute l’Union européenne ?",
+    "options": [
+      "112",
+      "118",
+      "1010"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le 112 est le numéro européen d’urgence."
+  },
+  {
+    "id": "q089",
+    "theme": "Premiers secours",
+    "scene": "",
+    "text": "Une victime est inconsciente et respire normalement. Après avoir alerté les secours, je dois notamment :",
+    "options": [
+      "Surveiller sa respiration",
+      "Suivre les instructions des secours",
+      "Lui donner à boire"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "La surveillance de la respiration et les instructions du service d’urgence sont essentielles. Ne rien donner à boire."
+  },
+  {
+    "id": "q090",
+    "theme": "Premiers secours",
+    "scene": "",
+    "text": "Un blessé est dans une voiture accidentée, sans danger immédiat autour de lui.",
+    "options": [
+      "Je le déplace systématiquement",
+      "Je le laisse en place et suis les instructions des secours",
+      "Je le force à se relever"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un déplacement inutile peut aggraver une blessure ; seul un danger immédiat peut justifier un dégagement d’urgence."
+  },
+  {
+    "id": "q091",
+    "theme": "Premiers secours",
+    "scene": "",
+    "text": "Lors de l’appel des secours, je précise :",
+    "options": [
+      "Le lieu exact",
+      "Le nombre de victimes et leur état apparent",
+      "Uniquement ma marque de voiture"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Le lieu, les circonstances, les risques et l’état des victimes permettent d’organiser les secours."
+  },
+  {
+    "id": "q092",
+    "theme": "Premiers secours",
+    "scene": "",
+    "text": "Mon véhicule tombe en panne sur autoroute. Une fois immobilisé en sécurité autant que possible :",
+    "options": [
+      "Je sors du côté protégé si possible et me mets derrière la glissière",
+      "Je reste sur la chaussée",
+      "Je contacte les secours ou l’assistance autoroutière depuis un endroit sûr"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "La priorité est de se mettre à l’abri du trafic et de demander l’intervention adaptée."
+  },
+  {
+    "id": "q093",
+    "theme": "Écoconduite",
+    "scene": "",
+    "text": "Pour réduire ma consommation, je peux :",
+    "options": [
+      "Anticiper les ralentissements",
+      "Accélérer brutalement à chaque feu",
+      "Maintenir une allure régulière lorsque possible"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Une conduite souple réduit les accélérations et freinages inutiles."
+  },
+  {
+    "id": "q094",
+    "theme": "Écoconduite",
+    "scene": "",
+    "text": "Des pneus sous-gonflés peuvent :",
+    "options": [
+      "Augmenter la consommation",
+      "Augmenter les risques liés à l’échauffement",
+      "Améliorer systématiquement la sécurité"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Le sous-gonflage augmente la résistance au roulement et les risques de dégradation."
+  },
+  {
+    "id": "q095",
+    "theme": "Écoconduite",
+    "scene": "",
+    "text": "Un coffre de toit vide, laissé en permanence sur le véhicule :",
+    "options": [
+      "Peut augmenter la consommation",
+      "Réduit toujours la consommation",
+      "Peut être retiré lorsqu’il est inutile"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Un coffre de toit augmente la résistance aérodynamique."
+  },
+  {
+    "id": "q096",
+    "theme": "Écoconduite",
+    "scene": "",
+    "text": "Pour un déplacement très court, quand c’est possible et sûr :",
+    "options": [
+      "Je peux marcher ou utiliser le vélo",
+      "La voiture est toujours le choix le moins polluant",
+      "Je peux regrouper plusieurs déplacements"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Les modes actifs et le regroupement des trajets peuvent réduire consommation et émissions."
+  },
+  {
+    "id": "q097",
+    "theme": "Écoconduite",
+    "scene": "",
+    "text": "En descente, pour garder la maîtrise du véhicule :",
+    "options": [
+      "Je reste sur un rapport adapté",
+      "Je coupe le moteur",
+      "Je passe systématiquement au point mort"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Un rapport adapté permet de bénéficier du frein moteur et de conserver la maîtrise."
+  },
+  {
+    "id": "q098",
+    "theme": "Réglementation et permis",
+    "scene": "",
+    "text": "À l’obtention du premier permis, combien de points comporte normalement le capital initial ?",
+    "options": [
+      "6",
+      "12",
+      "3"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le permis probatoire commence avec un capital de six points."
+  },
+  {
+    "id": "q099",
+    "theme": "Réglementation et permis",
+    "scene": "",
+    "text": "Un permis de conduire français hors période probatoire a un capital maximal de :",
+    "options": [
+      "6 points",
+      "12 points",
+      "20 points"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le plafond du permis est normalement douze points."
+  },
+  {
+    "id": "q100",
+    "theme": "Réglementation et permis",
+    "scene": "",
+    "text": "Pour réussir l’épreuve théorique générale de 40 questions, combien de bonnes réponses faut-il au minimum ?",
+    "options": [
+      "30",
+      "35",
+      "40"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Il faut obtenir au moins 35 bonnes réponses sur 40."
+  },
+  {
+    "id": "q101",
+    "theme": "Réglementation et permis",
+    "scene": "",
+    "text": "Pour circuler, une voiture doit au minimum être assurée pour :",
+    "options": [
+      "La responsabilité civile",
+      "Le vol",
+      "Tous les dommages au véhicule"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La responsabilité civile est l’assurance obligatoire de base."
+  },
+  {
+    "id": "q102",
+    "theme": "Réglementation et permis",
+    "scene": "",
+    "text": "Je prête ma voiture. Avant le départ, je vérifie notamment :",
+    "options": [
+      "Que le conducteur possède un permis valide adapté",
+      "Les conditions de mon contrat d’assurance",
+      "Que le conducteur n’a pas besoin de permis"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Il faut s’assurer du droit de conduire et des conditions d’assurance applicables."
+  }
+]

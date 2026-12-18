@@ -1,0 +1,18 @@
+RÉVISION CODE — V1 / décembre 2026
+
+Test immédiat : ouvrir index.html dans un navigateur. Les questions et les schémas sont intégrés au fichier, sans dépendance Internet. Le stockage des résultats dépend du navigateur et peut être indisponible depuis un fichier local.
+
+Installation Android (PWA) : décompresser le ZIP, publier tous les fichiers ensemble sur un hébergement HTTPS (par exemple GitHub Pages), ouvrir l'URL dans Chrome et choisir Installer l'application ou Ajouter à l'écran d'accueil. Après un premier chargement réussi, l'application peut fonctionner hors connexion. Aucun hébergement n'a été effectué par ChatGPT.
+
+102 questions originales. Les schémas sont des représentations pédagogiques simplifiées et non des photographies. Le chronomètre de 20 secondes est un réglage d'entraînement, pas une reproduction certifiée de l'examen officiel. Les séries d'examen équilibrent les thèmes sans prétendre reproduire la pondération officielle. Données locales uniquement. Les erreurs sont mises à jour à la fin des séances terminées.
+
+Sources publiques :
+https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006129092/
+https://www.service-public.gouv.fr/particuliers/vosdroits/F19460
+https://www.service-public.gouv.fr/particuliers/vosdroits/F628
+https://www.service-public.gouv.fr/particuliers/vosdroits/F19459
+https://www.service-public.fr/particuliers/vosdroits/F36485/3?idFicheParent=F2881
+https://modules.securite-routiere.gouv.fr/quizz/code/
+Questions non officielles, non validées par un enseignant de la conduite. À compléter avec un support officiel.
+
+questions.json : banque de questions source. L'application utilise une copie intégrée dans index.html ; toute modification de la banque nécessite de réinjecter le JSON dans la constante BANK de index.html, puis d'incrémenter le nom du cache dans sw.js pour les mises à jour PWA.
