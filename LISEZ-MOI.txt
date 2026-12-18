@@ -1,10 +1,7 @@
-RÉVISION CODE — V4 — décembre 2026
+RÉVISION CODE — V5 (refonte graphique)
 
-1 000 questions et variantes. 280 questions associées à des images ; 21 scènes photographiques de synthèse distinctes (9 précédentes + 12 nouvelles). Illustrations pédagogiques non officielles.
+Décompresser les 7 fichiers à la racine du dépôt GitHub Pages existant, remplacer les fichiers et valider le commit. Rouvrir l'application en ligne après publication.
 
-Les distracteurs des 185 familles de cas et de 150 questions initiales ont été retravaillés ; plusieurs exercices binaires transformés en choix argumentés. 140 variantes redondantes remplacées par des cas en photos. Les questions restent organisées en familles pour limiter la répétition dans une série. Les questions fondamentales nécessaires sont conservées. Les examens blancs cherchent à inclure au moins 18 questions illustrées si le tirage le permet (réglage pédagogique, pas une répartition officielle).
+Interface noir et or, accueil six cartes, suivi de séance par pastilles, corrections colorées. Banque V4 intacte (1 000 questions et variantes, 280 associées à des photos). Clé de sauvegarde et version de banque inchangées. Ne pas effacer les données du navigateur.
 
-Mise à jour : remplacer les sept fichiers à la racine du dépôt existant, sans effacer les données du navigateur. La clé de stockage reste identique ; les scores et corrections historiques utilisent la banque antérieure, et les séances en cours conservent leurs questions d’origine. Les erreurs des variantes remplacées sont réorientées vers leur cas initial. Les identifiants repurposés sont retirés des questions vues afin d’apprendre les nouvelles situations.
-
-Références : https://www.service-public.gouv.fr/particuliers/vosdroits/F19460 (vitesses), https://www.service-public.gouv.fr/particuliers/vosdroits/F2390 (probatoire), https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074228/LEGISCTA000006159602/ (priorités), https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006177133 (éclairage), https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074228/LEGISCTA000006159599/ (circulation et distances).
-Vérification réglementaire ciblée ; pas de validation exhaustive par un moniteur d’auto-école. Photos générées examinées visuellement ; elles ne proviennent pas de l’examen officiel.
+Questions non officielles, scènes de synthèse et schémas pédagogiques ; pas de validation exhaustive par un moniteur.
