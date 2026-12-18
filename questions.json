@@ -427,7 +427,8 @@
     "correct": [
       1
     ],
-    "explanation": "La limite générale est 130 km/h dans ces conditions."
+    "explanation": "La limite générale est 130 km/h dans ces conditions.",
+    "photo": "autoroute"
   },
   {
     "id": "q029",
@@ -457,7 +458,8 @@
     "correct": [
       1
     ],
-    "explanation": "La limite applicable au permis probatoire est 110 km/h sur une autoroute normalement à 130."
+    "explanation": "La limite applicable au permis probatoire est 110 km/h sur une autoroute normalement à 130.",
+    "photo": "autoroute"
   },
   {
     "id": "q031",
@@ -547,7 +549,8 @@
     "correct": [
       1
     ],
-    "explanation": "La distance minimale correspond au trajet parcouru pendant au moins deux secondes."
+    "explanation": "La distance minimale correspond au trajet parcouru pendant au moins deux secondes.",
+    "photo": "pluie"
   },
   {
     "id": "q037",
@@ -562,7 +565,8 @@
     "correct": [
       1
     ],
-    "explanation": "90 km/h = 25 m/s, soit 50 m en deux secondes."
+    "explanation": "90 km/h = 25 m/s, soit 50 m en deux secondes.",
+    "photo": "pluie"
   },
   {
     "id": "q038",
@@ -577,7 +581,8 @@
     "correct": [
       1
     ],
-    "explanation": "130 ÷ 3,6 ≈ 36 m/s. Deux secondes représentent environ 72 m."
+    "explanation": "130 ÷ 3,6 ≈ 36 m/s. Deux secondes représentent environ 72 m.",
+    "photo": "autoroute"
   },
   {
     "id": "q039",
@@ -593,7 +598,8 @@
       0,
       1
     ],
-    "explanation": "L’adhérence diminue sur chaussée mouillée ; il faut anticiper et augmenter les marges."
+    "explanation": "L’adhérence diminue sur chaussée mouillée ; il faut anticiper et augmenter les marges.",
+    "photo": "pluie"
   },
   {
     "id": "q040",
@@ -683,7 +689,8 @@
     "correct": [
       1
     ],
-    "explanation": "L’interdiction du téléphone tenu en main s’applique pendant la circulation, y compris au feu."
+    "explanation": "L’interdiction du téléphone tenu en main s’applique pendant la circulation, y compris au feu.",
+    "photo": "file"
   },
   {
     "id": "q046",
@@ -728,7 +735,8 @@
     "correct": [
       0
     ],
-    "explanation": "Une pause au moins toutes les deux heures est recommandée, plus tôt si la fatigue apparaît."
+    "explanation": "Une pause au moins toutes les deux heures est recommandée, plus tôt si la fatigue apparaît.",
+    "photo": "autoroute"
   },
   {
     "id": "q049",
@@ -790,7 +798,8 @@
       0,
       2
     ],
-    "explanation": "Je dois céder le passage au piéton manifestant clairement son intention de traverser."
+    "explanation": "Je dois céder le passage au piéton manifestant clairement son intention de traverser.",
+    "photo": "pieton"
   },
   {
     "id": "q053",
@@ -820,7 +829,8 @@
     "correct": [
       0
     ],
-    "explanation": "L’écart minimal légal est 1,5 m hors agglomération."
+    "explanation": "L’écart minimal légal est 1,5 m hors agglomération.",
+    "photo": "cycliste"
   },
   {
     "id": "q055",
@@ -835,7 +845,8 @@
     "correct": [
       1
     ],
-    "explanation": "Il faut attendre que le dépassement soit possible sans danger."
+    "explanation": "Il faut attendre que le dépassement soit possible sans danger.",
+    "photo": "cycliste"
   },
   {
     "id": "q056",
@@ -898,7 +909,8 @@
       0,
       1
     ],
-    "explanation": "L’ouverture d’une portière ne doit pas créer de danger pour les autres usagers."
+    "explanation": "L’ouverture d’une portière ne doit pas créer de danger pour les autres usagers.",
+    "photo": "stationnement"
   },
   {
     "id": "q060",
@@ -914,7 +926,8 @@
       0,
       1
     ],
-    "explanation": "Les antibrouillards avant et arrière peuvent être utilisés en cas de brouillard. Les feux de route peuvent éblouir par réflexion."
+    "explanation": "Les antibrouillards avant et arrière peuvent être utilisés en cas de brouillard. Les feux de route peuvent éblouir par réflexion.",
+    "photo": "brouillard"
   },
   {
     "id": "q061",
@@ -929,7 +942,8 @@
     "correct": [
       0
     ],
-    "explanation": "Les antibrouillards avant sont autorisés sous forte pluie, contrairement aux arrière."
+    "explanation": "Les antibrouillards avant sont autorisés sous forte pluie, contrairement aux arrière.",
+    "photo": "pluie"
   },
   {
     "id": "q062",
@@ -944,7 +958,8 @@
     "correct": [
       1
     ],
-    "explanation": "Il faut éviter d’éblouir les autres usagers et utiliser les feux de croisement."
+    "explanation": "Il faut éviter d’éblouir les autres usagers et utiliser les feux de croisement.",
+    "photo": "nuit"
   },
   {
     "id": "q063",
@@ -960,7 +975,8 @@
       0,
       2
     ],
-    "explanation": "Des gestes doux favorisent la récupération de l’adhérence."
+    "explanation": "Des gestes doux favorisent la récupération de l’adhérence.",
+    "photo": "pluie"
   },
   {
     "id": "q064",
@@ -976,7 +992,8 @@
       1,
       2
     ],
-    "explanation": "Une faible visibilité exige une vitesse réduite et de plus grandes marges."
+    "explanation": "Une faible visibilité exige une vitesse réduite et de plus grandes marges.",
+    "photo": "brouillard"
   },
   {
     "id": "q065",
@@ -1067,7 +1084,8 @@
     "correct": [
       1
     ],
-    "explanation": "L’arrêt et le stationnement sur un passage piéton sont interdits."
+    "explanation": "L’arrêt et le stationnement sur un passage piéton sont interdits.",
+    "photo": "pieton"
   },
   {
     "id": "q071",
@@ -1563,5 +1581,947 @@
       1
     ],
     "explanation": "Il faut s’assurer du droit de conduire et des conditions d’assurance applicables."
+  },
+  {
+    "id": "q103",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "photo": "pluie",
+    "text": "Sur cette chaussée mouillée, le risque de perte d’adhérence est :",
+    "options": [
+      "Plus élevé que sur sol sec",
+      "Toujours identique",
+      "Nul avec l’ABS"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’eau réduit l’adhérence disponible, même avec des aides électroniques. Il faut adapter son allure.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q104",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "pluie",
+    "text": "Je garde exactement la même vitesse que sur une route sèche. La distance de freinage risque :",
+    "options": [
+      "De diminuer",
+      "D’augmenter",
+      "De rester toujours identique"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "La chaussée humide peut allonger le freinage. Une marge supplémentaire est nécessaire.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q105",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "photo": "pluie",
+    "text": "Pour retrouver une bonne visibilité à travers le pare-brise, je peux :",
+    "options": [
+      "Adapter la vitesse des essuie-glaces",
+      "Utiliser le désembuage si nécessaire",
+      "Accélérer pour chasser l’eau"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Les essuie-glaces évacuent l’eau ; la ventilation et le désembuage traitent la condensation. Accélérer est inadapté.",
+    "source": "R412-6 ; R413-17"
+  },
+  {
+    "id": "q106",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "pluie",
+    "text": "Le conducteur devant moi ralentit. Quelle conduite limite le risque de collision ?",
+    "options": [
+      "Anticiper en relâchant l’accélérateur",
+      "Me rapprocher pour mieux voir",
+      "Freiner progressivement si nécessaire"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "L’anticipation et la distance permettent un ralentissement progressif. Se rapprocher réduit la marge de réaction.",
+    "source": "R412-12"
+  },
+  {
+    "id": "q107",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "photo": "pluie",
+    "text": "Dans ces conditions de pluie, si la visibilité devient insuffisante, quels feux dois-je utiliser normalement ?",
+    "options": [
+      "Feux de croisement",
+      "Feux de position seuls",
+      "Feux de route systématiquement"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Les feux de croisement rendent le véhicule visible sans éblouir les autres. Les feux de brouillard avant peuvent aussi être utilisés dans les conditions prévues.",
+    "source": "R416-6 ; R416-7"
+  },
+  {
+    "id": "q108",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "photo": "pluie",
+    "text": "Les sculptures de mes pneus servent notamment à :",
+    "options": [
+      "Évacuer l’eau sous les pneus",
+      "Supprimer tout risque d’aquaplanage",
+      "Favoriser l’adhérence sur sol mouillé"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Les rainures permettent l’évacuation de l’eau, mais aucun pneu ne supprime le risque d’aquaplanage.",
+    "source": "Sécurité routière — pneumatiques"
+  },
+  {
+    "id": "q109",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "brouillard",
+    "text": "Si la visibilité réelle est de 35 mètres et qu’aucune limite inférieure ne s’applique, quelle vitesse maximale est autorisée ?",
+    "options": [
+      "70 km/h",
+      "50 km/h",
+      "80 km/h"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Lorsque la visibilité est inférieure à 50 mètres, le plafond est de 50 km/h sur toutes les routes, ou moins si une limite ou la sécurité l’impose.",
+    "source": "R413-4"
+  },
+  {
+    "id": "q110",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "photo": "brouillard",
+    "text": "Pourquoi éviter les feux de route dans ce brouillard ?",
+    "options": [
+      "Ils peuvent se réfléchir sur les gouttelettes et gêner ma vision",
+      "Ils font disparaître le brouillard",
+      "Ils permettent toujours de voir plus loin"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La lumière des feux de route se diffuse dans le brouillard et peut dégrader la visibilité. Les feux de croisement sont adaptés.",
+    "source": "R416-6 ; R416-7"
+  },
+  {
+    "id": "q111",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "brouillard",
+    "text": "Je distingue seulement une courte portion de chaussée. Mon allure doit me permettre :",
+    "options": [
+      "De m’arrêter dans la distance visible disponible",
+      "De rester à la vitesse maximale habituelle",
+      "De suivre un véhicule à très courte distance"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Il faut adapter sa vitesse à la visibilité réelle et à la distance nécessaire pour s’arrêter.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q112",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "photo": "brouillard",
+    "text": "Si je rattrape un véhicule dans le brouillard, dois-je me coller à ses feux arrière pour me guider ?",
+    "options": [
+      "Oui, si je roule doucement",
+      "Non, je conserve une distance de sécurité suffisante",
+      "Oui, pour éviter de perdre sa trace"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Suivre trop près augmente le risque de collision, particulièrement lorsque la visibilité est mauvaise.",
+    "source": "R412-12"
+  },
+  {
+    "id": "q113",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "photo": "brouillard",
+    "text": "Lorsque je sors du brouillard et retrouve une bonne visibilité, que faire des feux de brouillard arrière ?",
+    "options": [
+      "Les conserver en permanence",
+      "Les éteindre",
+      "Les remplacer par les feux de route même si je croise quelqu’un"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les feux de brouillard arrière, très éblouissants, sont réservés au brouillard et aux chutes de neige.",
+    "source": "R416-7"
+  },
+  {
+    "id": "q114",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "brouillard",
+    "text": "Un véhicule très lent apparaît devant moi. Je ne vois pas assez loin sur la voie opposée. Puis-je entreprendre un dépassement ?",
+    "options": [
+      "Oui si je klaxonne",
+      "Non, j’attends de disposer d’une visibilité suffisante",
+      "Oui si j’accélère fortement"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un dépassement exige de pouvoir le réaliser sans danger, avec assez de visibilité et de place pour se rabattre.",
+    "source": "R414-4 ; R414-11"
+  },
+  {
+    "id": "q115",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "cycliste",
+    "text": "Ce cycliste peut être amené à s’écarter du bord de la chaussée. Pourquoi ?",
+    "options": [
+      "Un obstacle ou un défaut de la chaussée",
+      "Pour me laisser obligatoirement passer",
+      "Le vent ou un déséquilibre"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Un cycliste peut modifier sa trajectoire pour éviter un danger ou sous l’effet du vent. Il faut anticiper et conserver de l’espace.",
+    "source": "R414-4 ; R413-17"
+  },
+  {
+    "id": "q116",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "cycliste",
+    "text": "Avant de dépasser ce cycliste, hors agglomération, je vérifie :",
+    "options": [
+      "Que la voie opposée est libre suffisamment loin",
+      "Que je peux laisser au moins 1,50 m d’écart latéral",
+      "Uniquement que mon clignotant fonctionne"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Il faut pouvoir dépasser sans danger et garder au moins 1,50 m latéralement hors agglomération.",
+    "source": "R414-4"
+  },
+  {
+    "id": "q117",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "cycliste",
+    "text": "Pour signaler mon intention de dépasser, je dois notamment :",
+    "options": [
+      "Contrôler mes rétroviseurs et mon angle mort",
+      "Utiliser le clignotant approprié",
+      "Accélérer avant tout contrôle"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Les contrôles précèdent le changement de direction, qui doit être signalé. Le clignotant ne donne aucune priorité.",
+    "source": "R412-10 ; R414-4"
+  },
+  {
+    "id": "q118",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "cycliste",
+    "text": "Je viens de dépasser le cycliste. Quand me rabattre ?",
+    "options": [
+      "Dès que mon pare-chocs avant le dépasse",
+      "Lorsque je peux reprendre ma place sans le gêner ni le mettre en danger",
+      "Le plus près possible de lui"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Il faut laisser suffisamment d’espace au cycliste avant de reprendre sa place.",
+    "source": "R414-4 ; R414-10"
+  },
+  {
+    "id": "q119",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "photo": "cycliste",
+    "text": "Je suis pressé mais les conditions ne permettent pas de dépasser ce cycliste. Quelle attitude adopter ?",
+    "options": [
+      "Rester derrière avec une distance suffisante",
+      "Le pousser vers le bas-côté en me rapprochant",
+      "Multiplier les coups de klaxon pour le faire s’écarter"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le temps perdu ne justifie jamais un dépassement dangereux ni une pression sur un usager vulnérable.",
+    "source": "R412-12 ; R414-4 ; R416-1"
+  },
+  {
+    "id": "q120",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "cycliste",
+    "text": "Le gilet fluorescent du cycliste signifie-t-il que je peux réduire la marge de sécurité ?",
+    "options": [
+      "Oui en plein jour",
+      "Non, il améliore sa visibilité mais ne modifie pas les règles de dépassement",
+      "Oui s’il porte un casque"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Un équipement visible ne réduit ni la vulnérabilité du cycliste ni l’écart latéral obligatoire.",
+    "source": "R414-4"
+  },
+  {
+    "id": "q121",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "pieton",
+    "text": "Le piéton est déjà engagé sur le passage. Que dois-je faire ?",
+    "options": [
+      "M’arrêter pour le laisser terminer sa traversée",
+      "Passer derrière lui en frôlant ses jambes",
+      "Klaxonner pour le faire accélérer"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le conducteur doit céder le passage au piéton régulièrement engagé, au besoin en s’arrêtant.",
+    "source": "R415-11"
+  },
+  {
+    "id": "q122",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "pieton",
+    "text": "En approchant de ce passage pour piétons, quelle conduite est adaptée ?",
+    "options": [
+      "Anticiper un éventuel arrêt",
+      "Adapter mon allure",
+      "Accélérer avant que d’autres piétons arrivent"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Une allure adaptée permet de s’arrêter à temps devant les usagers vulnérables.",
+    "source": "R413-17 ; R415-11"
+  },
+  {
+    "id": "q123",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "pieton",
+    "text": "Après le passage du piéton, je redémarre :",
+    "options": [
+      "Dès qu’il quitte ma voie, sans autre contrôle",
+      "Après m’être assuré de ne gêner aucun autre piéton qui traverse ou s’apprête clairement à traverser",
+      "Sans regarder les trottoirs"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le premier piéton peut en masquer un autre. Il faut vérifier que la traversée est dégagée et respecter la priorité des piétons.",
+    "source": "R415-11"
+  },
+  {
+    "id": "q124",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "pieton",
+    "text": "Un véhicule est arrêté devant le passage. Si je ne peux pas vérifier qu’aucun piéton n’y est engagé, puis-je le dépasser ?",
+    "options": [
+      "Oui, s’il est arrêté depuis longtemps",
+      "Non",
+      "Oui, à condition de klaxonner"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "À l’approche d’un passage piéton, un dépassement exige de vérifier qu’aucun piéton n’y est engagé.",
+    "source": "R414-5"
+  },
+  {
+    "id": "q125",
+    "theme": "Arrêt et stationnement",
+    "scene": "",
+    "photo": "pieton",
+    "text": "En agglomération, hors emplacement aménagé, puis-je stationner à 3 mètres avant ce passage piéton, dans mon sens de circulation ?",
+    "options": [
+      "Oui, avec les feux de détresse",
+      "Non",
+      "Oui si j’ai une petite voiture"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Pour un véhicule motorisé, stationner dans les cinq mètres en amont d’un passage piéton, hors emplacement prévu à cet effet, est très gênant.",
+    "source": "R417-11"
+  },
+  {
+    "id": "q126",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "pieton",
+    "text": "Un piéton attend au bord de ce passage et indique clairement vouloir traverser. Dois-je lui céder le passage avant même qu’il pose le pied sur la chaussée ?",
+    "options": [
+      "Oui",
+      "Non, jamais avant qu’il soit engagé",
+      "Seulement s’il fait un signe avec la main"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La priorité s’applique aussi au piéton qui manifeste clairement son intention de traverser.",
+    "source": "R415-11"
+  },
+  {
+    "id": "q127",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "virage",
+    "text": "À l’approche du virage visible, je dois :",
+    "options": [
+      "Réduire mon allure si nécessaire avant le virage",
+      "Accélérer pour le franchir rapidement",
+      "Adapter ma vitesse à la visibilité"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Il faut anticiper le virage et conserver une vitesse adaptée à la visibilité et à l’adhérence.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q128",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "virage",
+    "text": "La route tourne et je ne vois pas la circulation au-delà du virage. Un véhicule lent me précède. Puis-je le dépasser en empruntant la voie opposée ?",
+    "options": [
+      "Non, tant que je n’ai pas une visibilité suffisante",
+      "Oui si aucune voiture n’est actuellement visible",
+      "Oui si je klaxonne"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Une voie apparemment libre ne garantit pas l’absence de véhicule masqué par le virage.",
+    "source": "R414-4 ; R414-11"
+  },
+  {
+    "id": "q129",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "photo": "virage",
+    "text": "Des feuilles humides se trouvent dans le virage. Je dois :",
+    "options": [
+      "Adapter mon allure",
+      "Éviter les manœuvres brutales",
+      "Freiner brusquement au milieu du virage sans nécessité"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Les feuilles humides peuvent réduire l’adhérence. Une conduite souple diminue le risque de perte de contrôle.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q130",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "virage",
+    "text": "Même si une limitation permet 80 km/h, cette vitesse est-elle toujours adaptée au virage ?",
+    "options": [
+      "Oui, la limitation garantit la sécurité",
+      "Non, je dois parfois rouler moins vite",
+      "Oui, avec des pneus neufs"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Une limitation est un plafond, pas une vitesse à atteindre. L’état de la route et la visibilité peuvent imposer une allure inférieure.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q131",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "virage",
+    "text": "Dans ce virage, je dois normalement :",
+    "options": [
+      "Rester dans ma voie",
+      "Couper la trajectoire sur la voie opposée pour gagner du temps",
+      "Prévoir qu’un véhicule peut arriver en face"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Il faut circuler dans sa voie et anticiper les usagers que la courbure masque.",
+    "source": "R412-9 ; R413-17"
+  },
+  {
+    "id": "q132",
+    "theme": "Écoconduite",
+    "scene": "",
+    "photo": "virage",
+    "text": "Pour franchir ce virage sans accélération ni freinage brutal, je privilégie :",
+    "options": [
+      "Une anticipation du ralentissement",
+      "Un freinage tardif et fort sans nécessité",
+      "Une reprise progressive de l’accélération lorsque les conditions le permettent"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Une conduite anticipée et régulière améliore la maîtrise du véhicule et peut réduire la consommation.",
+    "source": "Sécurité routière — écoconduite"
+  },
+  {
+    "id": "q133",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "autoroute",
+    "text": "Lorsque la voie de droite est libre et que mon dépassement est terminé, je dois :",
+    "options": [
+      "Rester sur la voie du milieu par habitude",
+      "Reprendre la voie de droite dès que cela est possible sans danger",
+      "Circuler sur la bande d’arrêt d’urgence"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "En circulation normale, on se tient à droite. Le rabattement doit être effectué sans gêner le véhicule dépassé.",
+    "source": "R412-9 ; R414-10"
+  },
+  {
+    "id": "q134",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "autoroute",
+    "text": "Je veux changer de voie sur cette autoroute. Quels contrôles effectuer avant la manœuvre ?",
+    "options": [
+      "Rétroviseurs",
+      "Angle mort du côté du changement",
+      "Seulement le compteur de vitesse"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Les rétroviseurs et le contrôle de l’angle mort permettent de détecter les véhicules proches avant de signaler et changer de voie.",
+    "source": "R412-10 ; R414-4"
+  },
+  {
+    "id": "q135",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "autoroute",
+    "text": "À 110 km/h, quelle distance représentent approximativement deux secondes ?",
+    "options": [
+      "30 m",
+      "61 m",
+      "110 m"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "110 km/h correspondent à environ 30,6 m/s. Deux secondes représentent environ 61 mètres.",
+    "source": "R412-12"
+  },
+  {
+    "id": "q136",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "photo": "autoroute",
+    "text": "Un long trajet sur cette route monotone me donne des signes de somnolence. Je dois :",
+    "options": [
+      "M’arrêter sur une aire dès que possible pour me reposer",
+      "Ouvrir la fenêtre et continuer coûte que coûte",
+      "Accélérer pour arriver plus tôt"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "La somnolence peut provoquer des endormissements brefs mais dangereux. Une pause sur une aire sûre est nécessaire.",
+    "source": "Sécurité routière — fatigue"
+  },
+  {
+    "id": "q137",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "autoroute",
+    "text": "Un véhicule arrive vite derrière moi alors que je termine un dépassement. Je dois :",
+    "options": [
+      "Me rabattre dès que je le peux sans danger",
+      "Dépasser la vitesse autorisée pour lui faire plaisir",
+      "Garder une allure adaptée sans réaction brusque"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Il faut laisser la voie libre dès que possible en sécurité, sans excès de vitesse ni rabattement dangereux.",
+    "source": "R412-9 ; R414-10"
+  },
+  {
+    "id": "q138",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "autoroute",
+    "text": "Je roule à 130 km/h. Un écart de 35 mètres avec la voiture devant moi représente environ :",
+    "options": [
+      "Une seconde",
+      "Deux secondes",
+      "Quatre secondes"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "130 km/h correspondent à environ 36 m/s. 35 m représentent environ une seconde, donc moins que le minimum réglementaire de deux secondes.",
+    "source": "R412-12"
+  },
+  {
+    "id": "q139",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "file",
+    "text": "Le feu est rouge et les voitures devant moi sont arrêtées. Je dois :",
+    "options": [
+      "M’arrêter derrière elles",
+      "Les contourner pour franchir le feu",
+      "Rester attentif à la circulation"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Le feu rouge impose l’arrêt ; la vigilance reste nécessaire même dans une file immobile.",
+    "source": "R412-30"
+  },
+  {
+    "id": "q140",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "file",
+    "text": "Le feu passe au vert, mais la sortie de l’intersection reste bloquée. Puis-je m’engager si je risque de bloquer le carrefour ?",
+    "options": [
+      "Oui, le vert me l’autorise toujours",
+      "Non, j’attends que l’espace de dégagement soit suffisant",
+      "Oui si la voiture de derrière klaxonne"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Il ne faut pas s’engager dans une intersection si le véhicule risque d’y être immobilisé et de bloquer les autres voies.",
+    "source": "R415-2"
+  },
+  {
+    "id": "q141",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "photo": "file",
+    "text": "Je suis immobilisé au feu, moteur coupé par le système Stop & Start. Puis-je lire un SMS sur un téléphone tenu en main ?",
+    "options": [
+      "Oui, le moteur est coupé",
+      "Non, je suis toujours en circulation",
+      "Oui si le feu reste rouge"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "L’interdiction du téléphone tenu en main s’applique également à l’arrêt temporaire au feu rouge.",
+    "source": "R412-6-1"
+  },
+  {
+    "id": "q142",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "file",
+    "text": "Lors du redémarrage de cette file, je dois :",
+    "options": [
+      "Laisser suffisamment d’espace avec le véhicule précédent",
+      "Démarrer sans regarder devant moi",
+      "Anticiper un nouvel arrêt"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Les files avancent et ralentissent souvent brusquement. Garder de l’espace réduit le risque de collision.",
+    "source": "R412-12"
+  },
+  {
+    "id": "q143",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "file",
+    "text": "Un deux-roues peut se trouver à proximité lors du redémarrage. Avant de me déporter, je dois :",
+    "options": [
+      "Vérifier mes rétroviseurs et mon angle mort",
+      "Considérer que personne ne peut être à côté",
+      "Signaler le changement de direction"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Il faut contrôler les zones masquées par le véhicule et avertir les autres usagers avant tout déport.",
+    "source": "R412-10 ; R414-4"
+  },
+  {
+    "id": "q144",
+    "theme": "Écoconduite",
+    "scene": "",
+    "photo": "file",
+    "text": "Dans cette circulation alternant arrêts et redémarrages, une conduite économique consiste notamment à :",
+    "options": [
+      "Anticiper les ralentissements",
+      "Éviter les accélérations brutales inutiles",
+      "Accélérer fortement pour rattraper la file"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "L’anticipation et les accélérations modérées réduisent les pertes d’énergie et améliorent la souplesse de conduite.",
+    "source": "Sécurité routière — écoconduite"
+  },
+  {
+    "id": "q145",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "photo": "nuit",
+    "text": "Le véhicule arrivant en sens inverse risque d’être ébloui par mes feux de route. Je dois :",
+    "options": [
+      "Passer aux feux de croisement suffisamment tôt",
+      "Conserver les feux de route jusqu’au croisement",
+      "Éteindre tous mes feux"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Le passage aux feux de croisement doit intervenir assez tôt pour ne pas éblouir les autres conducteurs.",
+    "source": "R416-6"
+  },
+  {
+    "id": "q146",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "nuit",
+    "text": "La zone éclairée devant moi est limitée. Je dois :",
+    "options": [
+      "Adapter mon allure à la distance sur laquelle je peux détecter un danger",
+      "Rouler aussi vite que de jour dans tous les cas",
+      "Augmenter ma vitesse si la route semble droite"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "L’obscurité réduit la distance de perception des obstacles ; la vitesse doit en tenir compte.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q147",
+    "theme": "Conducteur et risques",
+    "scene": "",
+    "photo": "nuit",
+    "text": "Pour limiter la gêne causée par les phares venant en face, il est préférable :",
+    "options": [
+      "D’éviter de fixer directement les phares",
+      "De garder des repères sur le bord droit de ma voie",
+      "De fermer les yeux au moment du croisement"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Éviter de fixer les sources lumineuses permet de conserver de meilleurs repères, sans quitter la route des yeux.",
+    "source": "Sécurité routière — conduite de nuit"
+  },
+  {
+    "id": "q148",
+    "theme": "Véhicule et équipements",
+    "scene": "",
+    "photo": "nuit",
+    "text": "Quels éléments favorisent ma visibilité de nuit ?",
+    "options": [
+      "Un pare-brise propre, à l’intérieur et à l’extérieur",
+      "Des optiques de phares propres",
+      "Des phares volontairement réglés trop haut"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Les salissures diffusent la lumière et diminuent la visibilité. Des phares trop hauts éblouissent les autres.",
+    "source": "R416-6 ; entretien du véhicule"
+  },
+  {
+    "id": "q149",
+    "theme": "Route et conditions difficiles",
+    "scene": "",
+    "photo": "nuit",
+    "text": "Après le croisement, sur une route non éclairée, sans autre usager susceptible d’être ébloui, quels feux permettent normalement de voir plus loin ?",
+    "options": [
+      "Feux de position",
+      "Feux de route",
+      "Feux de détresse"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les feux de route éclairent plus loin, mais il faut repasser en croisement dès qu’ils risquent de gêner un autre usager.",
+    "source": "R416-5 ; R416-6"
+  },
+  {
+    "id": "q150",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "nuit",
+    "text": "Pourquoi faut-il rester particulièrement attentif aux bords de cette route la nuit ?",
+    "options": [
+      "Un piéton ou un animal peut être difficile à voir",
+      "Tous les obstacles sont forcément réfléchissants",
+      "Les phares ne suppriment pas les zones d’ombre"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "La nuit, certains obstacles sont peu visibles. Adapter son allure et observer les bords de la route est essentiel.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q151",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "stationnement",
+    "text": "En longeant ces véhicules stationnés, quel danger dois-je anticiper ?",
+    "options": [
+      "L’ouverture d’une portière",
+      "Un piéton qui surgit entre les voitures",
+      "Aucun danger car les véhicules sont immobiles"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Les voitures stationnées masquent des piétons et peuvent voir une portière s’ouvrir soudainement.",
+    "source": "R413-17 ; R417-7"
+  },
+  {
+    "id": "q152",
+    "theme": "Vitesse et distances",
+    "scene": "",
+    "photo": "stationnement",
+    "text": "La rue est étroite et la visibilité entre les voitures est faible. Je dois :",
+    "options": [
+      "Adapter mon allure et pouvoir m’arrêter",
+      "Rouler obligatoirement à la vitesse maximale autorisée",
+      "Garder un espace latéral suffisant lorsque possible"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Il faut adapter sa vitesse et éviter de frôler les véhicules. Si l’espace est insuffisant, ralentir davantage ou attendre.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q153",
+    "theme": "Autres usagers",
+    "scene": "",
+    "photo": "stationnement",
+    "text": "Un ballon roule entre deux voitures stationnées et arrive sur la chaussée. Quelle réaction est adaptée ?",
+    "options": [
+      "Ralentir immédiatement et anticiper l’arrivée d’un enfant",
+      "Accélérer avant que l’enfant ne sorte",
+      "Me préparer à m’arrêter"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Un ballon peut être suivi par un enfant masqué par les véhicules. Il faut anticiper un arrêt.",
+    "source": "R413-17"
+  },
+  {
+    "id": "q154",
+    "theme": "Arrêt et stationnement",
+    "scene": "",
+    "photo": "stationnement",
+    "text": "Je suis garé dans l’un des véhicules à droite. Avant d’ouvrir ma portière côté circulation, je dois :",
+    "options": [
+      "Vérifier qu’aucun usager n’arrive",
+      "Ouvrir rapidement sans contrôle",
+      "Éviter toute ouverture dangereuse"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "L’ouverture d’une portière ne doit pas constituer un danger pour les autres usagers, notamment les cyclistes.",
+    "source": "R417-7"
+  },
+  {
+    "id": "q155",
+    "theme": "Circulation et priorités",
+    "scene": "",
+    "photo": "stationnement",
+    "text": "Un conducteur stationné allume son clignotant pour sortir de sa place. Ce clignotant :",
+    "options": [
+      "Lui donne automatiquement la priorité",
+      "M’avertit de son intention, mais ne lui donne pas la priorité",
+      "M’autorise à accélérer pour l’empêcher de sortir"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Le clignotant avertit d’une manœuvre. Le conducteur quittant son stationnement doit l’effectuer sans danger. Je reste vigilant.",
+    "source": "R412-10"
+  },
+  {
+    "id": "q156",
+    "theme": "Arrêt et stationnement",
+    "scene": "",
+    "photo": "stationnement",
+    "text": "Puis-je stationner en double file dans cette rue simplement pour aller acheter quelque chose ?",
+    "options": [
+      "Oui avec les feux de détresse",
+      "Non, le stationnement en double file est gênant",
+      "Oui si je ne reste que quelques minutes"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Les feux de détresse ne donnent pas le droit de stationner en double file.",
+    "source": "R417-10"
   }
 ]
