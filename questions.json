@@ -45,7 +45,8 @@
       0,
       2
     ],
-    "explanation": "L’arrêt complet à la ligne est obligatoire ; il faut ensuite avancer avec prudence et céder aux véhicules prioritaires."
+    "explanation": "L’arrêt complet à la ligne est obligatoire ; il faut ensuite avancer avec prudence et céder aux véhicules prioritaires.",
+    "photo": "lot03-p006"
   },
   {
     "id": "q004",
@@ -95,7 +96,8 @@
       0,
       2
     ],
-    "explanation": "Le feu rouge impose l’arrêt avant la ligne. Sans signal spécifique, tourner à droite n’est pas autorisé."
+    "explanation": "Le feu rouge impose l’arrêt avant la ligne. Sans signal spécifique, tourner à droite n’est pas autorisé.",
+    "photo": "lot03-p014"
   },
   {
     "id": "q007",
@@ -110,7 +112,8 @@
     "correct": [
       0
     ],
-    "explanation": "Le jaune fixe impose l’arrêt sauf si celui-ci ne peut plus être effectué dans des conditions de sécurité suffisantes."
+    "explanation": "Le jaune fixe impose l’arrêt sauf si celui-ci ne peut plus être effectué dans des conditions de sécurité suffisantes.",
+    "photo": "lot03-p117"
   },
   {
     "id": "q008",
@@ -158,7 +161,8 @@
       1,
       2
     ],
-    "explanation": "Le rouge clignotant interdit le franchissement, indépendamment de la position de la barrière."
+    "explanation": "Le rouge clignotant interdit le franchissement, indépendamment de la position de la barrière.",
+    "photo": "lot03-p063"
   },
   {
     "id": "q011",
@@ -251,7 +255,8 @@
     "correct": [
       0
     ],
-    "explanation": "Le disque rouge avec barre blanche indique le sens interdit."
+    "explanation": "Le disque rouge avec barre blanche indique le sens interdit.",
+    "photo": "lot03-p084"
   },
   {
     "id": "q017",
@@ -266,7 +271,8 @@
     "correct": [
       1
     ],
-    "explanation": "Un cercle bordé de rouge portant un nombre indique une limitation maximale de vitesse."
+    "explanation": "Un cercle bordé de rouge portant un nombre indique une limitation maximale de vitesse.",
+    "photo": "lot03-p093"
   },
   {
     "id": "q018",
@@ -281,7 +287,8 @@
     "correct": [
       0
     ],
-    "explanation": "Le losange jaune bordé de blanc signale une route prioritaire."
+    "explanation": "Le losange jaune bordé de blanc signale une route prioritaire.",
+    "photo": "lot03-p090"
   },
   {
     "id": "q019",
@@ -296,7 +303,8 @@
     "correct": [
       1
     ],
-    "explanation": "Le losange barré annonce la fin du caractère prioritaire."
+    "explanation": "Le losange barré annonce la fin du caractère prioritaire.",
+    "photo": "lot03-p091"
   },
   {
     "id": "q020",
@@ -311,7 +319,8 @@
     "correct": [
       0
     ],
-    "explanation": "Le disque bleu bordé de rouge avec une barre rouge interdit le stationnement."
+    "explanation": "Le disque bleu bordé de rouge avec une barre rouge interdit le stationnement.",
+    "photo": "lot03-p087"
   },
   {
     "id": "q021",
@@ -326,7 +335,8 @@
     "correct": [
       0
     ],
-    "explanation": "Deux barres rouges en croix interdisent arrêt et stationnement."
+    "explanation": "Deux barres rouges en croix interdisent arrêt et stationnement.",
+    "photo": "lot03-p086"
   },
   {
     "id": "q022",
@@ -467,7 +477,7 @@
       1
     ],
     "explanation": "La limite applicable au permis probatoire est 110 km/h sur une autoroute normalement à 130.",
-    "photo": "autoroute"
+    "photo": "lot03-p041"
   },
   {
     "id": "q031",
@@ -482,7 +492,8 @@
     "correct": [
       1
     ],
-    "explanation": "Lorsque la visibilité est inférieure à 50 m, la vitesse maximale est 50 km/h sur toutes les routes."
+    "explanation": "Lorsque la visibilité est inférieure à 50 m, la vitesse maximale est 50 km/h sur toutes les routes.",
+    "photo": "lot03-p043"
   },
   {
     "id": "q032",
@@ -527,7 +538,8 @@
     "correct": [
       1
     ],
-    "explanation": "Sur cette route, la pluie abaisse la limite à 100 km/h."
+    "explanation": "Sur cette route, la pluie abaisse la limite à 100 km/h.",
+    "photo": "lot03-p042"
   },
   {
     "id": "q035",
@@ -542,7 +554,8 @@
     "correct": [
       1
     ],
-    "explanation": "La limite générale est 80 km/h ; certaines sections sont soumises à des limites particulières."
+    "explanation": "La limite générale est 80 km/h ; certaines sections sont soumises à des limites particulières.",
+    "photo": "lot03-p135"
   },
   {
     "id": "q036",
@@ -609,7 +622,7 @@
       1
     ],
     "explanation": "L’adhérence diminue sur chaussée mouillée ; il faut anticiper et augmenter les marges.",
-    "photo": "pluie"
+    "photo": "lot03-p071"
   },
   {
     "id": "q040",
@@ -1040,7 +1053,8 @@
       1,
       2
     ],
-    "explanation": "Sur une chaussée glissante, limiter les actions brutales réduit le risque de perte d’adhérence."
+    "explanation": "Sur une chaussée glissante, limiter les actions brutales réduit le risque de perte d’adhérence.",
+    "photo": "lot03-p079"
   },
   {
     "id": "q066",
@@ -1073,7 +1087,8 @@
     "correct": [
       0
     ],
-    "explanation": "Les véhicules qui s’insèrent doivent céder aux véhicules déjà sur l’autoroute."
+    "explanation": "Les véhicules qui s’insèrent doivent céder aux véhicules déjà sur l’autoroute.",
+    "photo": "lot03-p038"
   },
   {
     "id": "q068",
@@ -1149,7 +1164,8 @@
     "correct": [
       1
     ],
-    "explanation": "La bande d’arrêt d’urgence est réservée aux nécessités absolues (R421-7). Un appel de convenance doit attendre un stationnement autorisé."
+    "explanation": "La bande d’arrêt d’urgence est réservée aux nécessités absolues (R421-7). Un appel de convenance doit attendre un stationnement autorisé.",
+    "photo": "lot03-p141"
   },
   {
     "id": "q073",
@@ -1692,7 +1708,7 @@
     "id": "q107",
     "theme": "Route et conditions difficiles",
     "scene": "",
-    "photo": "pluie",
+    "photo": "lot03-p081",
     "text": "Dans ces conditions de pluie, si la visibilité devient insuffisante, quels feux dois-je utiliser normalement ?",
     "options": [
       "Feux de croisement.",
@@ -1903,7 +1919,7 @@
     "id": "q119",
     "theme": "Conducteur et risques",
     "scene": "",
-    "photo": "cycliste",
+    "photo": "lot03-p023",
     "text": "Je suis pressé mais les conditions ne permettent pas de dépasser ce cycliste. Quelle attitude adopter ?",
     "options": [
       "Rester derrière avec une distance suffisante.",
@@ -2003,7 +2019,7 @@
     ],
     "explanation": "À l’approche d’un passage piéton, le dépassement exige notamment de vérifier qu’aucun piéton n’y est engagé (R414-5). En cas de doute, j’attends.",
     "source": "R414-5",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p015"
   },
   {
     "id": "q125",
@@ -2099,12 +2115,12 @@
     "id": "q130",
     "theme": "Vitesse et distances",
     "scene": "",
-    "photo": "virage",
+    "photo": "lot03-p134",
     "text": "La limitation est de 80 km/h à l’approche de ce virage. Comment choisir mon allure ?",
     "options": [
-      "Me fonder sur la limitation si le marquage reste visible.",
-      "Adapter ma vitesse à la visibilité et à la courbure.",
-      "Me fonder sur la limitation si la chaussée est sèche."
+      "Choisir mon allure d’après la limitation lorsque le marquage reste visible.",
+      "Adapter mon allure à la courbure du virage et à la visibilité disponible.",
+      "Rouler à la vitesse maximale autorisée lorsque la chaussée est sèche."
     ],
     "correct": [
       1
@@ -2171,7 +2187,7 @@
     "id": "q134",
     "theme": "Circulation et priorités",
     "scene": "",
-    "photo": "autoroute",
+    "photo": "lot03-p037",
     "text": "Je veux changer de voie sur cette autoroute. Quels contrôles effectuer avant la manœuvre ?",
     "options": [
       "Contrôler la circulation visible dans les rétroviseurs.",
@@ -2258,7 +2274,7 @@
     "id": "q139",
     "theme": "Circulation et priorités",
     "scene": "",
-    "text": "Le feu est rouge et la voiture devant moi est arrêtée. Je dois :",
+    "text": "Le feu est rouge et la voiture devant moi est arrêtée. Que dois-je faire ?",
     "options": [
       "Je m’arrête derrière elle.",
       "Je peux utiliser une voie voisine pour rejoindre l'avant de la file indépendamment des affectations.",
@@ -2454,7 +2470,7 @@
     "id": "q150",
     "theme": "Autres usagers",
     "scene": "",
-    "photo": "nuit",
+    "photo": "lot03-p073",
     "text": "Pourquoi faut-il rester particulièrement attentif aux bords de cette route la nuit ?",
     "options": [
       "Un piéton ou un animal peut être difficile à voir.",
@@ -2540,13 +2556,13 @@
     ],
     "explanation": "L’ouverture d’une portière ne doit pas constituer un danger pour les autres usagers, notamment les cyclistes.",
     "source": "R417-7",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p026"
   },
   {
     "id": "q155",
     "theme": "Circulation et priorités",
     "scene": "",
-    "photo": "stationnement",
+    "photo": "lot03-p101",
     "text": "Un conducteur stationné allume son clignotant pour sortir de sa place. Ce clignotant :",
     "options": [
       "Lui donne la priorité dès que sa voiture commence à bouger.",
@@ -2700,7 +2716,8 @@
       1
     ],
     "explanation": "Les indications des agents qui règlent la circulation priment sur les signaux.",
-    "family": "cas-3"
+    "family": "cas-3",
+    "photo": "lot03-p109"
   },
   {
     "id": "q164",
@@ -3024,7 +3041,8 @@
       1
     ],
     "explanation": "R414-16 : le conducteur sur le point d’être dépassé serre immédiatement à droite et ne doit pas accélérer, sous réserve de sécurité.",
-    "family": "cas-9"
+    "family": "cas-9",
+    "photo": "lot03-p045"
   },
   {
     "id": "q182",
@@ -3134,7 +3152,8 @@
       1
     ],
     "explanation": "Il faut céder aux véhicules d'intérêt général prioritaires annonçant leur approche, tout en préservant la sécurité.",
-    "family": "cas-11"
+    "family": "cas-11",
+    "photo": "lot03-p107"
   },
   {
     "id": "q188",
@@ -3241,7 +3260,8 @@
       1
     ],
     "explanation": "Avant de franchir l'axe pour éviter un obstacle, il faut s'assurer que la manœuvre peut être réalisée sans danger.",
-    "family": "cas-13"
+    "family": "cas-13",
+    "photo": "lot03-p110"
   },
   {
     "id": "q194",
@@ -3314,7 +3334,7 @@
     ],
     "explanation": "La priorité du piéton engagé régulièrement demeure ; le feu vert ne dispense pas de prudence.",
     "family": "photo4-11",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p116"
   },
   {
     "id": "q198",
@@ -3357,7 +3377,7 @@
     "id": "q200",
     "theme": "Circulation et priorités",
     "scene": "",
-    "photo": "rouge4",
+    "photo": "lot03-p118",
     "text": "Le feu est rouge. Si, lorsqu’il devient vert, des véhicules bloquent encore la sortie du carrefour, quelle proposition est exacte ?",
     "options": [
       "J'attends un espace permettant de dégager l'intersection.",
@@ -3458,7 +3478,7 @@
     ],
     "explanation": "Il est interdit et dangereux de reculer ou de traverser une zone neutralisée pour rattraper une sortie.",
     "family": "cas-17",
-    "photo": "autoroute"
+    "photo": "lot03-p039"
   },
   {
     "id": "q206",
@@ -3511,7 +3531,7 @@
     ],
     "explanation": "Le clignotant informe mais ne donne pas la priorité.",
     "family": "cas-18",
-    "photo": "file"
+    "photo": "lot03-p024"
   },
   {
     "id": "q209",
@@ -3951,7 +3971,7 @@
     ],
     "explanation": "La signalisation temporaire organise la circulation durant les travaux et doit être respectée.",
     "family": "cas-26",
-    "photo": "v6b10"
+    "photo": "lot03-p056"
   },
   {
     "id": "q234",
@@ -4199,7 +4219,8 @@
       1
     ],
     "explanation": "La signalisation de passage à niveau avertit d'un danger particulier.",
-    "family": "cas-31"
+    "family": "cas-31",
+    "photo": "lot03-p127"
   },
   {
     "id": "q248",
@@ -4256,7 +4277,8 @@
       1
     ],
     "explanation": "Une descente prolongée peut solliciter fortement les freins ; anticiper permet de conserver la maîtrise.",
-    "family": "cas-32"
+    "family": "cas-32",
+    "photo": "lot03-p065"
   },
   {
     "id": "q251",
@@ -4273,8 +4295,8 @@
     ],
     "explanation": "Le feu rouge clignotant impose l'arrêt ; la position de la barrière ne permet pas de déroger au signal.",
     "family": "photo4-41",
-    "photoReview": "replacement-needed",
-    "source": "R412-30 ; R422-3"
+    "source": "R412-30 ; R422-3",
+    "photo": "lot03-p002"
   },
   {
     "id": "q252",
@@ -4291,7 +4313,7 @@
     ],
     "explanation": "Le feu rouge clignotant impose l'arrêt ; la position de la barrière ne permet pas de déroger au signal.",
     "family": "photo4-41",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p060"
   },
   {
     "id": "q253",
@@ -4371,7 +4393,7 @@
     "id": "q257",
     "theme": "Signalisation",
     "scene": "",
-    "photo": "ecole4",
+    "photo": "lot03-p128",
     "text": "Le panneau triangulaire représentant des enfants est visible près de l'école. Quelle proposition est exacte ?",
     "options": [
       "Il annonce un danger lié à la présence possible d'enfants.",
@@ -4532,7 +4554,7 @@
     "id": "q266",
     "theme": "Vitesse et distances",
     "scene": "",
-    "photo": "tracteur4",
+    "photo": "lot03-p048",
     "text": "Le tracteur roule à 36 km/h. Je le suis à 36 km/h à environ 15 m. Quelle proposition est exacte ?",
     "options": [
       "Je parcours environ 10 m par seconde.",
@@ -4598,13 +4620,13 @@
     "explanation": "Les travailleurs et le rétrécissement constituent des risques imposant une adaptation de l'allure.",
     "family": "photo4-25",
     "source": "R413-17",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p005"
   },
   {
     "id": "q270",
     "theme": "Vitesse et distances",
     "scene": "",
-    "photo": "travaux4",
+    "photo": "lot03-p055",
     "text": "La chaussée est rétrécie et des personnes travaillent au bord de ma voie. Quelle proposition est exacte ?",
     "options": [
       "Je réduis mon allure même si elle est déjà sous la limite.",
@@ -4688,7 +4710,7 @@
     ],
     "explanation": "La vitesse maximale ne garantit pas une vitesse sûre pour chaque situation.",
     "family": "cas-40",
-    "photo": "virage"
+    "photo": "lot03-p012"
   },
   {
     "id": "q275",
@@ -4705,7 +4727,7 @@
     ],
     "explanation": "La vitesse maximale ne garantit pas une vitesse sûre pour chaque situation.",
     "family": "cas-40",
-    "photo": "virage"
+    "photo": "lot03-p129"
   },
   {
     "id": "q276",
@@ -4740,7 +4762,8 @@
       1
     ],
     "explanation": "Les enfants peuvent avoir des réactions imprévisibles ; il faut adapter l'allure.",
-    "family": "cas-41"
+    "family": "cas-41",
+    "photo": "lot03-p111"
   },
   {
     "id": "q278",
@@ -4899,7 +4922,8 @@
       1
     ],
     "explanation": "La vitesse doit permettre de réagir aux dangers qui peuvent être masqués.",
-    "family": "cas-44"
+    "family": "cas-44",
+    "photo": "lot03-p010"
   },
   {
     "id": "q287",
@@ -5025,7 +5049,7 @@
     ],
     "explanation": "L'aquaplanage peut faire perdre le contact des pneus avec la route. Il faut réduire l'allure et rester progressif.",
     "family": "cas-46",
-    "photo": "pluie"
+    "photo": "lot03-p080"
   },
   {
     "id": "q294",
@@ -5184,7 +5208,7 @@
     ],
     "explanation": "Les feux de croisement évitent l'éblouissement des usagers venant en face.",
     "family": "cas-49",
-    "photo": "nuit"
+    "photo": "lot03-p072"
   },
   {
     "id": "q303",
@@ -5268,7 +5292,7 @@
     "id": "q307",
     "theme": "Route et conditions difficiles",
     "scene": "",
-    "text": "Le soleil bas me gêne en sortie de virage. Quelles propositions sont exactes ?",
+    "text": "Le soleil bas, face à moi, m’éblouit. Quelles propositions sont exactes ?",
     "options": [
       "Adapter l’allure à la portion de route encore visible.",
       "Orienter le pare-soleil pour réduire la gêne lumineuse.",
@@ -5280,13 +5304,14 @@
       1
     ],
     "explanation": "L'éblouissement peut masquer un obstacle et impose une adaptation de l'allure.",
-    "family": "cas-51"
+    "family": "cas-51",
+    "photo": "lot03-p076"
   },
   {
     "id": "q308",
     "theme": "Route et conditions difficiles",
     "scene": "",
-    "text": "Le soleil bas me gêne en sortie de virage. Quelle proposition est exacte ?",
+    "text": "Le soleil bas, face à moi, m’éblouit. Quelle proposition est exacte ?",
     "options": [
       "Réduire l’allure jusqu’à pouvoir m’arrêter dans la portion de route visible.",
       "Conserver l’allure initiale grâce au pare-soleil.",
@@ -5296,7 +5321,8 @@
       0
     ],
     "explanation": "L'éblouissement peut masquer un obstacle et impose une adaptation de l'allure.",
-    "family": "cas-51"
+    "family": "cas-51",
+    "photo": "lot03-p143"
   },
   {
     "id": "q309",
@@ -5332,7 +5358,8 @@
       1
     ],
     "explanation": "Les rafales peuvent modifier la trajectoire, notamment à la sortie d'un abri ou au dépassement d'un camion.",
-    "family": "cas-52"
+    "family": "cas-52",
+    "photo": "lot03-p077"
   },
   {
     "id": "q311",
@@ -5357,7 +5384,7 @@
     "text": "La caméra de recul affiche une zone libre derrière la voiture. Quelles vérifications restent utiles ?",
     "options": [
       "Contrôler les côtés et les zones hors du champ de la caméra.",
-      "Se fier à l’image si les lignes de guidage sont centrées.",
+      "Limiter les vérifications à l’écran lorsque les lignes de guidage sont centrées.",
       "Adapter la vitesse pour pouvoir s’arrêter immédiatement.",
       "Se dispenser des rétroviseurs si un radar est présent."
     ],
@@ -5457,7 +5484,7 @@
     ],
     "explanation": "Le panneau C111 impose les feux de croisement. Les distances réglementaires et la signalisation particulière du tunnel s’appliquent.",
     "family": "tunnel-eclairage-distance",
-    "photo": "v7-11"
+    "photo": "lot03-p052"
   },
   {
     "id": "q318",
@@ -5492,7 +5519,8 @@
       1
     ],
     "explanation": "Une visibilité suffisante est indispensable ; le désembuage et, si nécessaire, un arrêt sûr sont prioritaires.",
-    "family": "cas-55"
+    "family": "cas-55",
+    "photo": "lot03-p082"
   },
   {
     "id": "q320",
@@ -5597,7 +5625,7 @@
     ],
     "explanation": "Une courbe peut masquer des véhicules ; il faut rester maître de sa trajectoire.",
     "family": "cas-57",
-    "photo": "virage"
+    "photo": "lot03-p064"
   },
   {
     "id": "q326",
@@ -5614,7 +5642,7 @@
     ],
     "explanation": "Une courbe peut masquer des véhicules ; il faut rester maître de sa trajectoire.",
     "family": "cas-57",
-    "photo": "virage"
+    "photo": "lot03-p013"
   },
   {
     "id": "q327",
@@ -5649,7 +5677,8 @@
       1
     ],
     "explanation": "Les feuilles mouillées peuvent rendre la chaussée glissante.",
-    "family": "cas-58"
+    "family": "cas-58",
+    "photo": "lot03-p078"
   },
   {
     "id": "q329",
@@ -5687,7 +5716,7 @@
     "family": "v7-11-33",
     "id": "q330",
     "source": "R416-18 ; panneau C111 (arrêté du 24/11/1967, art. 5)",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p003"
   },
   {
     "id": "q331",
@@ -5723,7 +5752,7 @@
     ],
     "explanation": "Hors agglomération, la distance latérale de dépassement d'un cycliste doit être d'au moins 1,50 m.",
     "family": "cas-59",
-    "photo": "cycliste"
+    "photo": "lot03-p022"
   },
   {
     "id": "q333",
@@ -5792,7 +5821,8 @@
     ],
     "explanation": "Énergie divisée par puissance : 25/50 h = 0,5 h. La recharge réelle peut prendre plus de temps selon le véhicule, la température et l’état de charge.",
     "family": "lot4-q336",
-    "source": "https://agirpourlatransition.ademe.fr/particuliers/mieux-consommer/mieux-choisir/bien-choisir-voiture-electrique"
+    "source": "https://agirpourlatransition.ademe.fr/particuliers/mieux-consommer/mieux-choisir/bien-choisir-voiture-electrique",
+    "photo": "lot03-p142"
   },
   {
     "id": "q337",
@@ -5830,7 +5860,7 @@
     ],
     "explanation": "Le conducteur doit céder aux piétons engagés ou manifestant clairement l'intention de traverser.",
     "family": "cas-61",
-    "photo": "pieton"
+    "photo": "lot03-p029"
   },
   {
     "id": "q339",
@@ -5847,7 +5877,7 @@
     ],
     "explanation": "Le conducteur doit céder aux piétons engagés ou manifestant clairement l'intention de traverser.",
     "family": "cas-61",
-    "photo": "pieton"
+    "photo": "lot03-p017"
   },
   {
     "id": "q340",
@@ -5866,7 +5896,7 @@
     ],
     "explanation": "La priorité protège aussi le piéton qui indique clairement son intention de traverser.",
     "family": "pieton-intention-r415-11",
-    "photo": "v6a09"
+    "photo": "lot03-p016"
   },
   {
     "id": "q341",
@@ -5919,7 +5949,7 @@
     ],
     "explanation": "Les véhicules lourds ont des angles morts importants.",
     "family": "cas-63",
-    "photo": "v6a11"
+    "photo": "lot03-p035"
   },
   {
     "id": "q344",
@@ -6130,7 +6160,7 @@
     ],
     "explanation": "Le risque d'ouverture d'une portière peut entraîner un déplacement soudain du cycliste.",
     "family": "cas-67",
-    "photo": "v7-04"
+    "photo": "lot03-p025"
   },
   {
     "id": "q356",
@@ -6231,9 +6261,9 @@
     "id": "q361",
     "theme": "Autres usagers",
     "scene": "",
-    "text": "Je croise un cavalier sur une petite route. Quelles propositions sont exactes ?",
+    "text": "Je rattrape un cavalier sur une petite route. Quelles propositions sont exactes ?",
     "options": [
-      "Adapter l’allure et conserver une marge latérale au croisement.",
+      "Adapter l’allure et conserver une marge latérale en le dépassant.",
       "Éviter les signaux ou bruits susceptibles de surprendre le cheval.",
       "Maintenir mon allure en comptant sur l’arrêt du cavalier.",
       "Utiliser des appels de phares répétés pour éviter de surprendre le cheval."
@@ -6243,7 +6273,8 @@
       1
     ],
     "explanation": "Les animaux peuvent réagir de manière imprévisible au bruit et à la proximité.",
-    "family": "cas-69"
+    "family": "cas-69",
+    "photo": "lot03-p031"
   },
   {
     "id": "q362",
@@ -6383,7 +6414,8 @@
     ],
     "explanation": "Une hybride rechargeable bénéficie du mode électrique lorsqu’elle est effectivement rechargée. Sans recharge régulière, sa consommation réelle peut s’éloigner fortement des valeurs annoncées.",
     "family": "lot4-q369",
-    "source": "https://agirpourlatransition.ademe.fr/particuliers/mieux-consommer/mieux-choisir/bien-choisir-voiture-electrique"
+    "source": "https://agirpourlatransition.ademe.fr/particuliers/mieux-consommer/mieux-choisir/bien-choisir-voiture-electrique",
+    "photo": "lot03-p113"
   },
   {
     "id": "q370",
@@ -6505,7 +6537,8 @@
       1
     ],
     "explanation": "Le stationnement en double file est gênant et les feux de détresse ne constituent pas une autorisation.",
-    "family": "cas-74"
+    "family": "cas-74",
+    "photo": "lot03-p098"
   },
   {
     "id": "q377",
@@ -6756,7 +6789,7 @@
     "id": "q391",
     "theme": "Arrêt et stationnement",
     "scene": "",
-    "text": "Je conduis dans une rue étroite bordée de voitures stationnées. Quelles propositions sont exactes ?",
+    "text": "Je conduis dans une rue bordée de voitures stationnées. Quelles propositions sont exactes ?",
     "options": [
       "J'adapte mon allure aux portières et piétons masqués.",
       "Je laisse une marge latérale si possible.",
@@ -6769,7 +6802,7 @@
     ],
     "explanation": "Les véhicules stationnés masquent les piétons et peuvent ouvrir une portière.",
     "family": "cas-79",
-    "photo": "stationnement"
+    "photo": "lot03-p103"
   },
   {
     "id": "q392",
@@ -8727,7 +8760,8 @@
       1
     ],
     "explanation": "La bande d'arrêt d'urgence reste dangereuse : il faut se protéger et alerter depuis un lieu sûr.",
-    "family": "cas-118"
+    "family": "cas-118",
+    "photo": "lot03-p051"
   },
   {
     "id": "q509",
@@ -9082,7 +9116,8 @@
       1
     ],
     "explanation": "Le ralenti inutile consomme du carburant et produit des émissions.",
-    "family": "cas-125"
+    "family": "cas-125",
+    "photo": "lot03-p097"
   },
   {
     "id": "q530",
@@ -9521,7 +9556,7 @@
     "explanation": "Dans un carrefour à sens giratoire, les usagers de l'anneau sont prioritaires ; le cédez-le-passage ne commande pas un arrêt systématique.",
     "family": "photo4-4",
     "source": "R415-10",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p004"
   },
   {
     "id": "q556",
@@ -9562,7 +9597,7 @@
     "id": "q558",
     "theme": "Circulation et priorités",
     "scene": "",
-    "photo": "giratoire4",
+    "photo": "lot03-p124",
     "text": "J'arrive à ce giratoire, signalé par un cédez-le-passage. Quelles propositions sont exactes ?",
     "options": [
       "Je cède le passage aux véhicules qui circulent déjà sur l'anneau.",
@@ -9593,7 +9628,8 @@
       1
     ],
     "explanation": "Les voies réservées ne sont pas ouvertes à tous les usagers.",
-    "family": "cas-135"
+    "family": "cas-135",
+    "photo": "lot03-p027"
   },
   {
     "id": "q560",
@@ -9670,7 +9706,7 @@
     "id": "q564",
     "theme": "Circulation et priorités",
     "scene": "",
-    "photo": "stop4",
+    "photo": "lot03-p007",
     "text": "Au STOP, si la visibilité reste insuffisante après un premier arrêt à la ligne, comment procéder ?",
     "options": [
       "Je cède le passage aux usagers de la route abordée.",
@@ -9885,7 +9921,7 @@
     "id": "q576",
     "theme": "Signalisation",
     "scene": "",
-    "photo": "rouge4",
+    "photo": "lot03-p009",
     "text": "Le feu de ma voie est rouge. Où dois-je normalement immobiliser mon véhicule ?",
     "options": [
       "Sans empiéter sur le passage piéton qui se trouve au-delà.",
@@ -9968,7 +10004,8 @@
       1
     ],
     "explanation": "La limitation zonale s'applique dans toute la zone jusqu'à sa sortie.",
-    "family": "cas-142"
+    "family": "cas-142",
+    "photo": "lot03-p088"
   },
   {
     "id": "q581",
@@ -10074,7 +10111,8 @@
       1
     ],
     "explanation": "Un chantier alterné exige le respect des feux et la vérification de la zone traversée.",
-    "family": "cas-144"
+    "family": "cas-144",
+    "photo": "lot03-p057"
   },
   {
     "id": "q587",
@@ -10129,7 +10167,7 @@
     ],
     "explanation": "La neige peut masquer des limites de voie et réduire fortement l'adhérence.",
     "family": "cas-145",
-    "photo": "neige4"
+    "photo": "lot03-p044"
   },
   {
     "id": "q590",
@@ -10146,7 +10184,7 @@
     ],
     "explanation": "La neige peut masquer des limites de voie et réduire fortement l'adhérence.",
     "family": "cas-145",
-    "photo": "neige4"
+    "photo": "lot03-p070"
   },
   {
     "id": "q591",
@@ -10163,7 +10201,7 @@
     ],
     "explanation": "La neige peut masquer des limites de voie et réduire fortement l'adhérence.",
     "family": "cas-145",
-    "photo": "neige4"
+    "photo": "lot03-p083"
   },
   {
     "id": "q592",
@@ -10181,7 +10219,8 @@
       1
     ],
     "explanation": "Éviter un obstacle ne doit pas créer un risque supplémentaire pour les autres usagers.",
-    "family": "cas-146"
+    "family": "cas-146",
+    "photo": "lot03-p138"
   },
   {
     "theme": "Route et conditions difficiles",
@@ -10251,7 +10290,7 @@
     "options": [
       "Observer les espaces de dégagement avant d’atteindre le rétrécissement.",
       "Évaluer la largeur disponible sans serrer excessivement le mur.",
-      "Me fier uniquement à la largeur apparente sur le pare-brise.",
+      "Évaluer le passage d’après la largeur apparente sur le pare-brise, sans vérifier les côtés.",
       "Accélérer pour éviter de gêner l’autre véhicule."
     ],
     "correct": [
@@ -10298,7 +10337,8 @@
       1
     ],
     "explanation": "Un animal peut apparaître brusquement, particulièrement à proximité des bois.",
-    "family": "cas-148"
+    "family": "cas-148",
+    "photo": "lot03-p131"
   },
   {
     "id": "q599",
@@ -10406,7 +10446,8 @@
       1
     ],
     "explanation": "Une inondation peut masquer des obstacles et emporter un véhicule ; il faut éviter de s'y engager.",
-    "family": "cas-150"
+    "family": "cas-150",
+    "photo": "lot03-p058"
   },
   {
     "id": "q605",
@@ -10460,7 +10501,8 @@
       1
     ],
     "explanation": "Le croisement doit préserver la sécurité des usagers vulnérables.",
-    "family": "cas-151"
+    "family": "cas-151",
+    "photo": "lot03-p036"
   },
   {
     "id": "q608",
@@ -10477,7 +10519,7 @@
     ],
     "explanation": "R415-11 impose de céder le passage au piéton qui traverse régulièrement ou manifeste clairement son intention.",
     "family": "pieton-intention-r415-11",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p018"
   },
   {
     "id": "q609",
@@ -10568,7 +10610,8 @@
       1
     ],
     "explanation": "La présence d'enfants justifie une vigilance accrue et une vitesse adaptée.",
-    "family": "cas-153"
+    "family": "cas-153",
+    "photo": "lot03-p032"
   },
   {
     "id": "q614",
@@ -10674,7 +10717,8 @@
       1
     ],
     "explanation": "Les personnes qui se déplacent lentement doivent pouvoir traverser en sécurité.",
-    "family": "cas-155"
+    "family": "cas-155",
+    "photo": "lot03-p030"
   },
   {
     "id": "q620",
@@ -10734,7 +10778,7 @@
     "id": "q623",
     "theme": "Autres usagers",
     "scene": "",
-    "photo": "bus4",
+    "photo": "lot03-p020",
     "text": "Si le bus visible à droite signale son départ de l’arrêt en agglomération, quelle proposition est exacte ?",
     "options": [
       "Je ralentis pour lui permettre de repartir.",
@@ -10908,7 +10952,7 @@
     "id": "q633",
     "theme": "Arrêt et stationnement",
     "scene": "",
-    "photo": "bus4",
+    "photo": "lot03-p096",
     "text": "Je souhaite déposer un passager sur l'emplacement réservé au bus. Quelle proposition est exacte ?",
     "options": [
       "Je ne peux pas me servir des feux de détresse comme dérogation.",
@@ -10943,7 +10987,7 @@
     "id": "q635",
     "theme": "Arrêt et stationnement",
     "scene": "",
-    "photo": "bus4",
+    "photo": "lot03-p099",
     "text": "Je souhaite déposer un passager sur l'emplacement réservé au bus. Quelle proposition est exacte ?",
     "options": [
       "Je cherche un emplacement autorisé.",
@@ -11168,9 +11212,9 @@
     "text": "Je distingue moins bien les distances la nuit et la fatigue commence à se manifester. Quelles mesures sont pertinentes ?",
     "options": [
       "Augmenter la distance avec les véhicules précédents.",
-      "M’arrêter dans un lieu autorisé et sûr pour me reposer.",
+      "M'arrêter dans un lieu autorisé et sûr pour me reposer avant de repartir.",
       "Rouler plus près des feux arrière pour mieux suivre la trajectoire.",
-      "Me fier au régulateur pour compenser ma baisse de vigilance."
+      "Activer le régulateur pour compenser ma baisse de vigilance."
     ],
     "correct": [
       0,
@@ -11838,7 +11882,8 @@
       1
     ],
     "explanation": "Le triangle doit avertir suffisamment tôt et sa pose n'est pas exigée si elle met la vie en danger.",
-    "family": "cas-177"
+    "family": "cas-177",
+    "photo": "lot03-p106"
   },
   {
     "id": "q686",
@@ -11874,7 +11919,7 @@
     ],
     "explanation": "Il est interdit de s'engager si l'on risque d'être immobilisé sur le passage à niveau.",
     "family": "photo4-42",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p062"
   },
   {
     "id": "q688",
@@ -11971,7 +12016,7 @@
     "id": "q693",
     "theme": "Circulation et priorités",
     "scene": "",
-    "photo": "train4",
+    "photo": "lot03-p061",
     "text": "Le train traverse le passage à niveau. Les barrières sont fermées. Quelle proposition est exacte ?",
     "options": [
       "Je reste arrêté avant la barrière.",
@@ -12107,7 +12152,8 @@
       1
     ],
     "explanation": "La sécurité et la maîtrise du véhicule priment sur une économie éventuelle de carburant.",
-    "family": "cas-182"
+    "family": "cas-182",
+    "photo": "lot03-p047"
   },
   {
     "id": "q701",
@@ -12477,10 +12523,10 @@
     "photo": "ecole4",
     "text": "Un enfant s'approche d'une ouverture dans la barrière près de l'école. Je suis encore à distance. Que faire ?",
     "options": [
-      "Anticiper une traversée imprévisible.",
+      "Anticiper une traversée imprévisible de l'enfant par l'ouverture.",
       "Conserver mon allure puisqu'une barrière borde le trottoir.",
       "Préparer un ralentissement et un arrêt si nécessaire.",
-      "Me fier au fait que les adultes présents contrôleront tous les enfants."
+      "Conserver mon allure en supposant que les adultes retiendront les enfants."
     ],
     "correct": [
       0,
@@ -12542,7 +12588,8 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 110 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-1-False-par temps sec avec bonne visibilité"
+    "family": "limite-1-False-par temps sec avec bonne visibilité",
+    "photo": "lot03-p095"
   },
   {
     "id": "q725",
@@ -12887,7 +12934,7 @@
     "text": "Je viens de me garer à droite, le long d’une chaussée. Avant d'ouvrir ma portière côté circulation, je dois :",
     "options": [
       "Vérifier qu'aucun usager ne sera gêné ou mis en danger.",
-      "Me contenter du rétroviseur intérieur.",
+      "Limiter le contrôle au rétroviseur intérieur.",
       "Contrôler aussi les zones non visibles dans les rétroviseurs.",
       "Ouvrir rapidement pour réduire la durée d'exposition, sans contrôle préalable."
     ],
@@ -12989,7 +13036,8 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 80 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-3-False-par temps sec avec bonne visibilité"
+    "family": "limite-3-False-par temps sec avec bonne visibilité",
+    "photo": "lot03-p133"
   },
   {
     "id": "q749",
@@ -13064,7 +13112,8 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-3-False-avec une visibilité réelle de 35 m"
+    "family": "limite-3-False-avec une visibilité réelle de 35 m",
+    "photo": "lot03-p069"
   },
   {
     "id": "q753",
@@ -13308,7 +13357,7 @@
     "explanation": "18/3,6 = 5 m/s ; 8 m représentent 1,60 s. Le minimum temporel vaut 10 m, soit 2 m de plus ; les conditions peuvent imposer un écart supérieur.",
     "source": "R412-12",
     "family": "v6-ecart-calc",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p114"
   },
   {
     "id": "q766",
@@ -13383,7 +13432,7 @@
     "explanation": "36/3,6 = 10 m/s ; 16 m représentent 1,60 s. Le minimum temporel vaut 20 m, soit 4 m de plus ; les conditions peuvent imposer un écart supérieur.",
     "source": "R412-12",
     "family": "v6-ecart-calc",
-    "photoReview": "replacement-needed"
+    "photo": "lot03-p050"
   },
   {
     "id": "q770",
@@ -13444,7 +13493,7 @@
     "id": "q773",
     "theme": "Vitesse et distances",
     "scene": "",
-    "photo": "v6a01",
+    "photo": "lot03-p112",
     "text": "La voiture sortant de l’accès privé apparaît à 25 m. Je roule à 36 km/h. Supposons une réaction d’une seconde et une distance de freinage de 18 m dans ces conditions. Quelles affirmations sont exactes ?",
     "options": [
       "La distance d’arrêt estimée est d’environ 28 m.",
@@ -14503,8 +14552,8 @@
     "options": [
       "Disposer d'une marge suffisante sans le contraindre à freiner.",
       "Me rabattre aussitôt que l'arrière de ma voiture dépasse sa cabine.",
-      "Vérifier mes rétroviseurs et signaler le mouvement.",
-      "Me fier uniquement à mon détecteur d'angle mort."
+      "Vérifier mes rétroviseurs et mon angle mort, puis signaler le mouvement.",
+      "Engager le rabattement dès que le détecteur d’angle mort ne signale plus de véhicule."
     ],
     "correct": [
       0,
@@ -15080,7 +15129,7 @@
     "id": "q861",
     "theme": "Route et conditions difficiles",
     "scene": "",
-    "photo": "v6a07",
+    "photo": "lot03-p068",
     "text": "La pluie est forte, mais il n'y a ni neige ni brouillard. Quels feux sont autorisés dans ces conditions ?",
     "options": [
       "Les feux avant de brouillard, en complément ou à la place des feux de croisement.",
@@ -15152,7 +15201,8 @@
       1
     ],
     "explanation": "La marge latérale minimale est de 1 m. Le dépassement exige aussi une visibilité et un espace suffisants.",
-    "family": "cycle-dep-True"
+    "family": "cycle-dep-True",
+    "photo": "lot03-p021"
   },
   {
     "theme": "Vitesse et distances",
@@ -15175,7 +15225,7 @@
   {
     "theme": "Vitesse et distances",
     "scene": "",
-    "photo": "v7-11",
+    "photo": "lot03-p054",
     "text": "Dans ce tunnel, je roule à 72 km/h. La signalisation impose au moins 50 m entre véhicules en mouvement. Quelles affirmations sont exactes ?",
     "options": [
       "Le minimum général de deux secondes correspond à 40 m.",
@@ -15362,7 +15412,7 @@
     "id": "q876",
     "theme": "Autres usagers",
     "scene": "",
-    "text": "Je veux dépasser un cycliste hors agglomération. Je peux laisser 0,5 m latéralement, et la visibilité et l’espace pour me rabattre sont suffisants. Les autres conditions du dépassement sont réunies. Quelles propositions sont exactes ?",
+    "text": "Je veux dépasser ce groupe de cyclistes hors agglomération. Je peux laisser 0,5 m latéralement, et la visibilité et l’espace pour me rabattre sont suffisants. Les autres conditions du dépassement sont réunies. Quelles propositions sont exactes ?",
     "options": [
       "L’écart latéral minimal est de 1,5 m.",
       "Je dois reporter le dépassement.",
@@ -15374,7 +15424,8 @@
       1
     ],
     "explanation": "La marge latérale minimale est de 1,5 m. Le dépassement exige aussi une visibilité et un espace suffisants.",
-    "family": "cycle-dep-False"
+    "family": "cycle-dep-False",
+    "photo": "lot03-p139"
   },
   {
     "theme": "Vitesse et distances",
@@ -15652,7 +15703,8 @@
       0
     ],
     "explanation": "La piste doit rester disponible pour les cycles. Le motif de commodité ne crée pas d’exception. Qualification : très gênant.",
-    "family": "parking-1"
+    "family": "parking-1",
+    "photo": "lot03-p100"
   },
   {
     "id": "q892",
@@ -15903,7 +15955,7 @@
     "id": "q905",
     "theme": "Circulation et priorités",
     "scene": "",
-    "photo": "sortie4",
+    "photo": "lot03-p122",
     "text": "J’ai manqué la sortie et une zone hachurée sépare ma voie de la bretelle. Quelles affirmations sont exactes ?",
     "options": [
       "Je poursuis jusqu’à une sortie que je peux emprunter régulièrement.",
@@ -16108,7 +16160,7 @@
     "id": "q916",
     "theme": "Vitesse et distances",
     "scene": "",
-    "photo": "v6b02",
+    "photo": "lot03-p104",
     "text": "Un piéton apparaît près de la livraison à 30 m. Je roule à 36 km/h. Supposons une réaction d’une seconde et une distance de freinage de 16 m dans ces conditions. Quelles affirmations sont exactes ?",
     "options": [
       "La distance d’arrêt estimée est d’environ 26 m.",
@@ -16370,7 +16422,8 @@
     ],
     "explanation": "En agglomération, la piste ou bande cyclable doit être utilisée lorsqu’elle existe (R412-43-1). La limite de la chaussée ne rend pas ce choix facultatif.",
     "family": "lot4-q930",
-    "source": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048035783"
+    "source": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048035783",
+    "photo": "lot03-p033"
   },
   {
     "id": "q931",
@@ -16753,7 +16806,8 @@
       0
     ],
     "explanation": "L'éblouissement dans les rétroviseurs doit également être évité.",
-    "family": "unique4-951"
+    "family": "unique4-951",
+    "photo": "lot03-p074"
   },
   {
     "id": "q952",
@@ -16769,7 +16823,8 @@
       0
     ],
     "explanation": "Les feux de croisement permettent d'être vu sans éblouir ; les feux arrière de brouillard sont réservés au brouillard ou à la neige.",
-    "family": "unique4-952"
+    "family": "unique4-952",
+    "photo": "lot03-p075"
   },
   {
     "id": "q953",
@@ -16859,7 +16914,8 @@
       1
     ],
     "explanation": "90 km/h correspondent à 25 m/s. La distance de freinage s'ajoute à la distance de réaction.",
-    "family": "unique4-957"
+    "family": "unique4-957",
+    "photo": "lot03-p040"
   },
   {
     "id": "q958",
@@ -16893,7 +16949,8 @@
       1
     ],
     "explanation": "Le changement de voie impose de vérifier qu'il peut être effectué sans danger ni gêne pour les usagers déjà présents.",
-    "family": "unique4-959"
+    "family": "unique4-959",
+    "photo": "lot03-p046"
   },
   {
     "id": "q960",
@@ -16978,7 +17035,8 @@
       1
     ],
     "explanation": "La disparition d'une voie ne transfère pas automatiquement la priorité à ses usagers.",
-    "family": "unique4-964"
+    "family": "unique4-964",
+    "photo": "lot03-p132"
   },
   {
     "id": "q965",
