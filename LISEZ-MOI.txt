@@ -1,4 +1,9 @@
-Révision Code V8 Lot 13 — version de publication, banque 19.
-Extraire le ZIP. Dans le dépôt GitHub, remplacer les fichiers à la racine et ajouter le dossier photos complet (221 WebP), sans l’aplatir. Conserver les données de navigation et faire une sauvegarde avant mise à jour.
-Les images externes ont des noms immuables : si une image est modifiée, créer un nouveau nom de fichier et mettre à jour PHOTOS et ASSETS. Les anciennes versions intégrées dans l’historique sont conservées. questions.json reste disponible pour audit mais n’est pas précaché.
-q139 : sans photo jusqu’à validation d’une nouvelle scène. q247 : photo validée intégrée.
+RÉVISION CODE — V8 LOT 16 FINAL — banque 22
+1 000 questions, 300 illustrations distinctes validées, 574 questions illustrées.
+Mise à jour complète depuis le Lot 13 et son correctif. 79 nouvelles illustrations nettes depuis le Lot 13.
+62 corrections textuelles du Lot 14, correctif vocal des Lots 15-16.
+q520 : question conservée, sans illustration jusqu’à validation d’une nouvelle scène.
+Avant mise à jour, sauvegarder les résultats depuis les paramètres. Extraire tous les fichiers, copier à la racine du dépôt en conservant le dossier photos. Ne pas supprimer les données de navigation ni désinstaller l’application.
+À la fin d’une séance, rechercher la mise à jour dans Paramètres, puis activer la nouvelle version lorsqu’elle est prête. Vérifier l’accueil (V8 · lot 16 — 300 photos), les résultats et le fonctionnement hors connexion.
+Les tests indépendants de Claude sur la recette Lot 16 ont validé la migration, le cache et le moteur vocal simulé sous Chrome. Aucun test de synthèse vocale sur téléphone physique.
+Certification individuelle des sources et réécriture anti-biais restent ouvertes.
