@@ -183,7 +183,7 @@
     "id": "q012",
     "theme": "Circulation et priorités",
     "scene": "",
-    "text": "Sur autoroute, j’ai terminé mon dépassement et la voie de droite est libre.",
+    "text": "Sur autoroute, j’ai terminé mon dépassement et la voie de droite est libre. Quelles propositions sont exactes ?",
     "options": [
       "Je conserve la voie centrale si je roule à la vitesse maximale autorisée.",
       "Je me rabats à droite après contrôle.",
@@ -199,7 +199,7 @@
     "id": "q013",
     "theme": "Circulation et priorités",
     "scene": "",
-    "text": "Je veux changer de voie. Le clignotant est activé.",
+    "text": "Je veux changer de voie. Le clignotant est activé. Quelles propositions sont exactes ?",
     "options": [
       "Le clignotant me donne priorité si la voie est ralentie.",
       "Je vérifie mon angle mort.",
@@ -215,7 +215,7 @@
     "id": "q014",
     "theme": "Circulation et priorités",
     "scene": "",
-    "text": "Je tourne à gauche et une voiture arrive en sens inverse tout droit.",
+    "text": "Je tourne à gauche et une voiture arrive en sens inverse tout droit. Quelles propositions sont exactes ?",
     "options": [
       "Je la laisse passer.",
       "Je peux tourner avant le véhicule en face parce que je suis déjà positionné pour tourner.",
@@ -231,7 +231,7 @@
     "id": "q015",
     "theme": "Circulation et priorités",
     "scene": "",
-    "text": "Une ambulance du SAMU annonce son approche avec ses avertisseurs spéciaux.",
+    "text": "Une ambulance du SAMU annonce son approche avec ses avertisseurs spéciaux. Quelle proposition est exacte ?",
     "options": [
       "Je facilite son passage sans créer de danger.",
       "Je bénéficie de la priorité tant que je n'ai pas vu le véhicule dans mon rétroviseur.",
@@ -402,7 +402,7 @@
     "id": "q026",
     "theme": "Signalisation",
     "scene": "stop",
-    "text": "Le panneau STOP est présent mais la ligne au sol est effacée.",
+    "text": "Le panneau STOP est présent mais la ligne au sol est effacée. Quelle proposition est exacte ?",
     "options": [
       "Je marque l’arrêt à la limite de la chaussée abordée avant de m’engager.",
       "Je m’arrête au niveau du panneau placé en retrait.",
@@ -417,7 +417,7 @@
     "id": "q027",
     "theme": "Signalisation",
     "scene": "",
-    "text": "Un agent réglant la circulation me fait signe de passer alors que le feu est rouge.",
+    "text": "Un agent réglant la circulation me fait signe de passer alors que le feu est rouge. Quelles propositions sont exactes ?",
     "options": [
       "Je suis les indications de l’agent.",
       "Le feu rouge reste prioritaire sur les indications de l'agent.",
@@ -445,7 +445,8 @@
     "explanation": "La limite générale est 130 km/h dans ces conditions.",
     "photo": "audit02-q028",
     "source": "R413-2",
-    "photoReview": null
+    "photoReview": null,
+    "family": "serie-vitesse-autoroute-130"
   },
   {
     "id": "q029",
@@ -461,7 +462,8 @@
       1
     ],
     "explanation": "Sous la pluie, la limite est abaissée à 110 km/h sur une autoroute normalement limitée à 130.",
-    "photo": "v6b07"
+    "photo": "v6b07",
+    "family": "serie-vitesse-autoroute-130"
   },
   {
     "id": "q030",
@@ -477,7 +479,8 @@
       1
     ],
     "explanation": "La limite applicable au permis probatoire est 110 km/h sur une autoroute normalement à 130.",
-    "photo": "lot03-p041"
+    "photo": "lot03-p041",
+    "family": "serie-vitesse-autoroute-130"
   },
   {
     "id": "q031",
@@ -493,7 +496,8 @@
       1
     ],
     "explanation": "Lorsque la visibilité est inférieure à 50 m, la vitesse maximale est 50 km/h sur toutes les routes.",
-    "photo": "lot03-p043"
+    "photo": "lot03-p043",
+    "family": "serie-vitesse-autoroute-130"
   },
   {
     "id": "q032",
@@ -508,7 +512,8 @@
     "correct": [
       1
     ],
-    "explanation": "La limitation générale en agglomération est de 50 km/h."
+    "explanation": "La limitation générale en agglomération est de 50 km/h.",
+    "family": "serie-vitesse-agglomeration"
   },
   {
     "id": "q033",
@@ -523,7 +528,8 @@
     "correct": [
       1
     ],
-    "explanation": "La limite générale de ce type de route est 110 km/h."
+    "explanation": "La limite générale de ce type de route est 110 km/h.",
+    "family": "serie-vitesse-2x2-terre-plein"
   },
   {
     "id": "q034",
@@ -539,7 +545,8 @@
       1
     ],
     "explanation": "Sur cette route, la pluie abaisse la limite à 100 km/h.",
-    "photo": "lot03-p042"
+    "photo": "lot03-p042",
+    "family": "serie-vitesse-2x2-terre-plein"
   },
   {
     "id": "q035",
@@ -555,7 +562,8 @@
       1
     ],
     "explanation": "La limite générale est 80 km/h ; certaines sections sont soumises à des limites particulières.",
-    "photo": "lot03-p135"
+    "photo": "lot03-p135",
+    "family": "serie-vitesse-route-80"
   },
   {
     "id": "q036",
@@ -605,7 +613,8 @@
       1
     ],
     "explanation": "130 ÷ 3,6 ≈ 36 m/s. Deux secondes représentent environ 72 m.",
-    "photo": "autoroute"
+    "photo": "autoroute",
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q039",
@@ -673,7 +682,7 @@
     "id": "q043",
     "theme": "Conducteur et risques",
     "scene": "",
-    "text": "Avec un permis classique, quel est le seuil général d’interdiction lié à l’alcool dans le sang ?",
+    "text": "Pour un titulaire du permis B hors période probatoire et hors régime particulier, quel est le seuil général d’interdiction lié à l’alcool dans le sang ?",
     "options": [
       "0,2 g/L.",
       "0,5 g/L.",
@@ -736,7 +745,7 @@
     "id": "q047",
     "theme": "Conducteur et risques",
     "scene": "",
-    "text": "Je bâille, mes paupières deviennent lourdes.",
+    "text": "Je bâille, mes paupières deviennent lourdes. Quelle proposition est exacte ?",
     "options": [
       "Je m’arrête dans un endroit sûr pour me reposer.",
       "Je peux poursuivre jusqu'à l'aire prévue dans 45 minutes si je bois un café.",
@@ -745,7 +754,8 @@
     "correct": [
       0
     ],
-    "explanation": "La somnolence impose une vraie pause et du repos."
+    "explanation": "La somnolence impose une vraie pause et du repos.",
+    "family": "cas-83"
   },
   {
     "id": "q048",
@@ -767,7 +777,7 @@
     "id": "q049",
     "theme": "Conducteur et risques",
     "scene": "",
-    "text": "Un médicament porte un pictogramme rouge de niveau 3 pour la conduite.",
+    "text": "Un médicament porte un pictogramme rouge de niveau 3 pour la conduite. Quelle proposition est exacte ?",
     "options": [
       "Je peux conduire si le médicament est délivré sur ordonnance.",
       "Je ne conduis pas et je demande l’avis d’un médecin avant la reprise.",
@@ -776,7 +786,8 @@
     "correct": [
       1
     ],
-    "explanation": "Le niveau 3 indique un danger majeur pour la conduite."
+    "explanation": "Le niveau 3 indique un danger majeur pour la conduite.",
+    "family": "cas-164"
   },
   {
     "id": "q050",
@@ -813,7 +824,7 @@
     "id": "q052",
     "theme": "Autres usagers",
     "scene": "pedestrian",
-    "text": "Un piéton manifeste clairement son intention de traverser.",
+    "text": "Un piéton manifeste clairement son intention de traverser. Quelles propositions sont exactes ?",
     "options": [
       "Je cède le passage.",
       "Je ne cède que lorsque la personne pose le pied sur la chaussée.",
@@ -868,7 +879,7 @@
     "id": "q055",
     "theme": "Autres usagers",
     "scene": "cycle",
-    "text": "Je ne peux pas dépasser un cycliste en respectant l’écart latéral minimal.",
+    "text": "Je ne peux pas dépasser un cycliste en respectant l’écart latéral minimal. Quelle proposition est exacte ?",
     "options": [
       "Je peux réduire l'écart minimum si le cycliste porte un casque.",
       "Je patiente derrière à distance suffisante.",
@@ -887,7 +898,7 @@
     "id": "q056",
     "theme": "Autres usagers",
     "scene": "truck",
-    "text": "Je roule à droite d’un poids lourd qui pourrait tourner à droite.",
+    "text": "Je roule à droite d’un poids lourd qui pourrait tourner à droite. Quelles propositions sont exactes ?",
     "options": [
       "Je peux rester à sa hauteur si je vois sa cabine dans mon rétroviseur.",
       "Je me maintiens hors de son angle mort.",
@@ -903,7 +914,7 @@
     "id": "q057",
     "theme": "Autres usagers",
     "scene": "",
-    "text": "Un enfant joue près de la chaussée.",
+    "text": "Un enfant joue près de la chaussée. Quelles propositions sont exactes ?",
     "options": [
       "Je réduis mon allure avant d’arriver à sa hauteur.",
       "Je me tiens prêt à freiner si l’enfant change de trajectoire.",
@@ -919,7 +930,7 @@
     "id": "q058",
     "theme": "Autres usagers",
     "scene": "",
-    "text": "En agglomération, supposons que cet autobus signale son départ de l’arrêt.",
+    "text": "En agglomération, supposons que cet autobus signale son départ de l’arrêt. Quelle proposition est exacte ?",
     "options": [
       "Je facilite son départ en ralentissant et, si nécessaire, en m’arrêtant.",
       "Je garde la priorité jusqu’à ce que le bus s’engage dans ma voie.",
@@ -993,7 +1004,7 @@
     "id": "q062",
     "theme": "Route et conditions difficiles",
     "scene": "night",
-    "text": "De nuit, sur une route non éclairée, un véhicule arrive en face.",
+    "text": "De nuit, sur une route non éclairée, un véhicule arrive en face. Quelle proposition est exacte ?",
     "options": [
       "Je garde les feux de route jusqu'au moment où le véhicule arrive à ma hauteur.",
       "Je passe en feux de croisement.",
@@ -1009,7 +1020,7 @@
     "id": "q063",
     "theme": "Route et conditions difficiles",
     "scene": "rain",
-    "text": "Ma voiture commence à aquaplaner.",
+    "text": "Ma voiture commence à aquaplaner. Quelles propositions sont exactes ?",
     "options": [
       "Je relâche progressivement l’accélérateur.",
       "Je freine fermement puisque l'ABS rétablit l'adhérence.",
@@ -1026,7 +1037,7 @@
     "id": "q064",
     "theme": "Route et conditions difficiles",
     "scene": "fog",
-    "text": "Dans le brouillard, je vois mal la route.",
+    "text": "Dans le brouillard, je vois mal la route. Quelles propositions sont exactes ?",
     "options": [
       "Je peux conserver le même intervalle qu'à sec si je vois les feux du véhicule précédent.",
       "Je réduis ma vitesse.",
@@ -1204,7 +1215,7 @@
     "id": "q075",
     "theme": "Véhicule et équipements",
     "scene": "",
-    "text": "Le voyant rouge de pression d’huile moteur s’allume en roulant.",
+    "text": "Le voyant rouge de pression d’huile moteur s’allume en roulant. Quelle proposition est exacte ?",
     "options": [
       "Je poursuis si le niveau d'huile était correct lors de mon dernier contrôle.",
       "Je m’arrête en sécurité et coupe le moteur.",
@@ -1252,7 +1263,7 @@
     "id": "q078",
     "theme": "Véhicule et équipements",
     "scene": "",
-    "text": "Le pare-brise est embué avant le départ.",
+    "text": "Le pare-brise est embué avant le départ. Quelles propositions sont exactes ?",
     "options": [
       "Je désembue avant de partir.",
       "Le recyclage d'air prolongé évacue mieux l'humidité que le désembuage.",
@@ -1299,7 +1310,7 @@
     "id": "q081",
     "theme": "Véhicule et équipements",
     "scene": "",
-    "text": "Le voyant rouge de température moteur s’allume.",
+    "text": "Le voyant rouge de température moteur s’allume. Quelles propositions sont exactes ?",
     "options": [
       "Je m’arrête en sécurité.",
       "Je contrôle immédiatement le liquide en ouvrant le bouchon encore chaud.",
@@ -1316,7 +1327,7 @@
     "id": "q082",
     "theme": "Passagers et installation",
     "scene": "",
-    "text": "Un passager adulte est installé à l’arrière, sur un siège équipé d’une ceinture. Aucune exemption légale ne s’applique.",
+    "text": "Un passager adulte est installé à l’arrière, sur un siège équipé d’une ceinture. Aucune exemption légale ne s’applique. Quelles propositions sont exactes ?",
     "options": [
       "Il doit attacher sa ceinture.",
       "Il est dispensé si le trajet est effectué à moins de 30 km/h.",
@@ -1347,7 +1358,7 @@
     "id": "q084",
     "theme": "Passagers et installation",
     "scene": "",
-    "text": "Un siège enfant dos à la route est installé légalement à l’avant.",
+    "text": "Un siège enfant dos à la route est installé légalement à l’avant. Quelle proposition est exacte ?",
     "options": [
       "L’airbag frontal passager doit être désactivé avant le trajet.",
       "L’airbag frontal peut rester actif si le siège est reculé.",
@@ -1356,13 +1367,14 @@
     "correct": [
       0
     ],
-    "explanation": "Un airbag frontal actif peut gravement blesser un enfant installé dos à la route."
+    "explanation": "Un airbag frontal actif peut gravement blesser un enfant installé dos à la route.",
+    "family": "cas-109"
   },
   {
     "id": "q085",
     "theme": "Passagers et installation",
     "scene": "",
-    "text": "Je charge des bagages lourds.",
+    "text": "Je charge des bagages lourds. Quelles propositions sont exactes ?",
     "options": [
       "Je les arrime correctement.",
       "La plage arrière convient aux bagages lourds si la masse maximale n'est pas dépassée.",
@@ -1440,7 +1452,7 @@
     "id": "q090",
     "theme": "Premiers secours",
     "scene": "",
-    "text": "Un blessé est dans une voiture accidentée, sans danger immédiat autour de lui.",
+    "text": "Un blessé est dans une voiture accidentée, sans danger immédiat autour de lui. Quelle proposition est exacte ?",
     "options": [
       "Je l'aide à sortir dès qu'il peut bouger ses jambes.",
       "Je le laisse en place et suis les instructions des secours.",
@@ -1530,7 +1542,8 @@
       0,
       2
     ],
-    "explanation": "Un coffre de toit augmente la résistance aérodynamique."
+    "explanation": "Un coffre de toit augmente la résistance aérodynamique.",
+    "photo": "lot06-f161"
   },
   {
     "id": "q096",
@@ -1591,7 +1604,8 @@
     "correct": [
       1
     ],
-    "explanation": "Le plafond du permis est normalement douze points."
+    "explanation": "Le plafond du permis est normalement douze points.",
+    "family": "unique4-995"
   },
   {
     "id": "q100",
@@ -2043,7 +2057,8 @@
       1
     ],
     "explanation": "Pour un véhicule motorisé, le stationnement à moins de 5 m en amont d’un passage piéton hors emplacement aménagé est très gênant (R417-11).",
-    "source": "R417-11"
+    "source": "R417-11",
+    "family": "serie-qualification-stationnement"
   },
   {
     "id": "q126",
@@ -4126,7 +4141,8 @@
       1
     ],
     "explanation": "L'interdiction d'arrêt est plus large que l'interdiction de stationnement.",
-    "family": "cas-29"
+    "family": "cas-29",
+    "photo": "lot06-f085"
   },
   {
     "id": "q242",
@@ -4142,7 +4158,8 @@
       0
     ],
     "explanation": "L'interdiction d'arrêt est plus large que l'interdiction de stationnement.",
-    "family": "cas-29"
+    "family": "cas-29",
+    "photo": "lot06-f085"
   },
   {
     "id": "q243",
@@ -5150,7 +5167,7 @@
       1
     ],
     "explanation": "Les feux arrière de brouillard sont réservés au brouillard et aux chutes de neige.",
-    "family": "pluie-antibrouillards-r416-7",
+    "family": "unique4-953",
     "photo": "lot04-p017"
   },
   {
@@ -7118,13 +7135,13 @@
       "Je prévois un conducteur sobre ou un autre moyen de transport.",
       "Je ne me fie pas à ma seule sensation d'être en état de conduire.",
       "La sensation de sobriété permet de déterminer si le seuil légal est respecté.",
-      "Un repas pris après avoir bu accélère suffisamment l'élimination pour garantir le retour."
+      "Un repas pris après avoir bu permet de reprendre le volant sans attendre."
     ],
     "correct": [
       0,
       1
     ],
-    "explanation": "Seul le temps permet à l'organisme d'éliminer l'alcool ; le café et la douche ne l'accélèrent pas suffisamment pour garantir la sécurité.",
+    "explanation": "Seul le temps permet à l’organisme d’éliminer l’alcool. Un repas, le café et la douche ne l’accélèrent pas.",
     "family": "cas-85",
     "photo": "lot05-q409"
   },
@@ -7136,12 +7153,12 @@
     "options": [
       "Je prévois un conducteur sobre ou un autre moyen de transport.",
       "La sensation de sobriété permet de déterminer si le seuil légal est respecté.",
-      "Un repas pris après avoir bu accélère suffisamment l'élimination pour garantir le retour."
+      "Un repas pris après avoir bu permet de reprendre le volant sans attendre."
     ],
     "correct": [
       0
     ],
-    "explanation": "Seul le temps permet à l'organisme d'éliminer l'alcool ; le café et la douche ne l'accélèrent pas suffisamment pour garantir la sécurité.",
+    "explanation": "Seul le temps permet à l’organisme d’éliminer l’alcool. Un repas, le café et la douche ne l’accélèrent pas.",
     "family": "cas-85"
   },
   {
@@ -7152,12 +7169,12 @@
     "options": [
       "Je ne me fie pas à ma seule sensation d'être en état de conduire.",
       "La sensation de sobriété permet de déterminer si le seuil légal est respecté.",
-      "Un repas pris après avoir bu accélère suffisamment l'élimination pour garantir le retour."
+      "Un repas pris après avoir bu permet de reprendre le volant sans attendre."
     ],
     "correct": [
       0
     ],
-    "explanation": "Seul le temps permet à l'organisme d'éliminer l'alcool ; le café et la douche ne l'accélèrent pas suffisamment pour garantir la sécurité.",
+    "explanation": "Seul le temps permet à l’organisme d’éliminer l’alcool. Un repas, le café et la douche ne l’accélèrent pas.",
     "family": "cas-85"
   },
   {
@@ -9003,7 +9020,8 @@
       1
     ],
     "explanation": "Un coffre de toit augmente la résistance à l'air et peut accroître la consommation.",
-    "family": "cas-122"
+    "family": "cas-122",
+    "photo": "lot06-f161"
   },
   {
     "id": "q521",
@@ -9019,7 +9037,8 @@
       0
     ],
     "explanation": "Un coffre de toit augmente la résistance à l'air et peut accroître la consommation.",
-    "family": "cas-122"
+    "family": "cas-122",
+    "photo": "lot06-f161"
   },
   {
     "id": "q522",
@@ -9035,7 +9054,8 @@
       0
     ],
     "explanation": "Si le coffre doit rester en place, sa fixation doit être contrôlée. Le retirer lorsqu’il ne sert pas permet de limiter la résistance à l’air.",
-    "family": "cas-122"
+    "family": "cas-122",
+    "photo": "lot06-f161"
   },
   {
     "id": "q523",
@@ -9884,7 +9904,8 @@
       1
     ],
     "explanation": "La fin du caractère prioritaire impose de tenir compte des règles applicables aux intersections suivantes.",
-    "family": "cas-139"
+    "family": "cas-139",
+    "photo": "lot06-f173"
   },
   {
     "id": "q572",
@@ -12418,7 +12439,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 130 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-0-False-par temps sec avec bonne visibilité",
+    "family": "serie-vitesse-autoroute-130",
     "photo": "autoroute"
   },
   {
@@ -12455,7 +12476,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 110 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-0-False-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-autoroute-130",
     "photo": "v6b07"
   },
   {
@@ -12493,7 +12514,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-0-False-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-autoroute-130"
   },
   {
     "id": "q717",
@@ -12530,7 +12551,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 110 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-0-True-par temps sec avec bonne visibilité",
+    "family": "serie-vitesse-autoroute-130",
     "photo": "autoroute"
   },
   {
@@ -12567,7 +12588,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 110 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-0-True-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-autoroute-130",
     "photo": "v6b07"
   },
   {
@@ -12605,7 +12626,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-0-True-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-autoroute-130"
   },
   {
     "id": "q723",
@@ -12642,7 +12663,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 110 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-1-False-par temps sec avec bonne visibilité",
+    "family": "serie-vitesse-2x2-terre-plein",
     "photo": "lot03-p095"
   },
   {
@@ -12681,7 +12702,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 100 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-1-False-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-2x2-terre-plein",
     "photo": "v6b07"
   },
   {
@@ -12719,7 +12740,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-1-False-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-2x2-terre-plein"
   },
   {
     "id": "q729",
@@ -12756,7 +12777,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 100 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-1-True-par temps sec avec bonne visibilité"
+    "family": "serie-vitesse-2x2-terre-plein"
   },
   {
     "id": "q731",
@@ -12793,7 +12814,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 100 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-1-True-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-2x2-terre-plein",
     "photo": "v6b07"
   },
   {
@@ -12831,7 +12852,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-1-True-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-2x2-terre-plein"
   },
   {
     "id": "q735",
@@ -12857,7 +12878,7 @@
     "id": "q736",
     "theme": "Vitesse et distances",
     "scene": "",
-    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h comportant deux voies affectées à mon sens de circulation, par temps sec avec bonne visibilité, avec un permis non probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
+    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h sur une chaussée unique sans terre-plein central comportant deux voies affectées à mon sens de circulation, par temps sec avec bonne visibilité, avec un permis non probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
     "options": [
       "90 km/h.",
       "100 km/h.",
@@ -12868,7 +12889,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 90 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-2-False-par temps sec avec bonne visibilité"
+    "family": "serie-vitesse-2-voies-meme-sens"
   },
   {
     "id": "q737",
@@ -12894,7 +12915,7 @@
     "id": "q738",
     "theme": "Vitesse et distances",
     "scene": "",
-    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h comportant deux voies affectées à mon sens de circulation, sous la pluie, avec une visibilité supérieure à 50 m, avec un permis non probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
+    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h sur une chaussée unique sans terre-plein central comportant deux voies affectées à mon sens de circulation, sous la pluie, avec une visibilité supérieure à 50 m, avec un permis non probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
     "options": [
       "80 km/h.",
       "90 km/h.",
@@ -12905,7 +12926,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 80 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-2-False-sous la pluie, avec une visibilité supérieure à 50 m"
+    "family": "serie-vitesse-2-voies-meme-sens"
   },
   {
     "id": "q739",
@@ -12915,8 +12936,8 @@
     "text": "Immobilisé à un feu rouge, moteur coupé par le Stop & Start, quelles affirmations sont exactes à propos du téléphone tenu en main ?",
     "options": [
       "L’immobilisation au feu relève encore de la circulation.",
-      "L’arrêt automatique du moteur suspend l’interdiction du téléphone.",
-      "Le frein de stationnement ne suspend pas l’interdiction du téléphone.",
+      "L’arrêt automatique du moteur suspend l’interdiction d’utiliser un téléphone tenu en main.",
+      "Le frein de stationnement ne suspend pas l’interdiction d’utiliser un téléphone tenu en main.",
       "La consultation est autorisée si elle cesse avant le vert."
     ],
     "correct": [
@@ -12931,7 +12952,7 @@
     "id": "q740",
     "theme": "Vitesse et distances",
     "scene": "",
-    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h comportant deux voies affectées à mon sens de circulation, avec une visibilité réelle de 35 m, avec un permis non probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
+    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h sur une chaussée unique sans terre-plein central comportant deux voies affectées à mon sens de circulation, avec une visibilité réelle de 35 m, avec un permis non probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
     "options": [
       "50 km/h.",
       "60 km/h.",
@@ -12942,7 +12963,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-2-False-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-2-voies-meme-sens"
   },
   {
     "id": "q741",
@@ -12968,7 +12989,7 @@
     "id": "q742",
     "theme": "Vitesse et distances",
     "scene": "",
-    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h comportant deux voies affectées à mon sens de circulation, par temps sec avec bonne visibilité, avec un permis probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
+    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h sur une chaussée unique sans terre-plein central comportant deux voies affectées à mon sens de circulation, par temps sec avec bonne visibilité, avec un permis probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
     "options": [
       "80 km/h.",
       "90 km/h.",
@@ -12979,7 +13000,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 80 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-2-True-par temps sec avec bonne visibilité"
+    "family": "serie-vitesse-2-voies-meme-sens"
   },
   {
     "id": "q743",
@@ -13005,7 +13026,7 @@
     "id": "q744",
     "theme": "Vitesse et distances",
     "scene": "",
-    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h comportant deux voies affectées à mon sens de circulation, sous la pluie, avec une visibilité supérieure à 50 m, avec un permis probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
+    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h sur une chaussée unique sans terre-plein central comportant deux voies affectées à mon sens de circulation, sous la pluie, avec une visibilité supérieure à 50 m, avec un permis probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
     "options": [
       "80 km/h.",
       "90 km/h.",
@@ -13016,7 +13037,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 80 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-2-True-sous la pluie, avec une visibilité supérieure à 50 m"
+    "family": "serie-vitesse-2-voies-meme-sens"
   },
   {
     "id": "q745",
@@ -13042,7 +13063,7 @@
     "id": "q746",
     "theme": "Vitesse et distances",
     "scene": "",
-    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h comportant deux voies affectées à mon sens de circulation, avec une visibilité réelle de 35 m, avec un permis probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
+    "text": "Je circule hors agglomération, sur une section normalement limitée à 90 km/h sur une chaussée unique sans terre-plein central comportant deux voies affectées à mon sens de circulation, avec une visibilité réelle de 35 m, avec un permis probatoire. Aucune restriction supplémentaire ne s’applique. Quelle vitesse maximale est autorisée ?",
     "options": [
       "50 km/h.",
       "60 km/h.",
@@ -13053,7 +13074,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-2-True-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-2-voies-meme-sens"
   },
   {
     "id": "q747",
@@ -13090,7 +13111,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 80 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-3-False-par temps sec avec bonne visibilité",
+    "family": "serie-vitesse-route-80",
     "photo": "lot03-p133"
   },
   {
@@ -13128,7 +13149,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 80 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-3-False-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-route-80",
     "photo": "pluie"
   },
   {
@@ -13166,7 +13187,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-3-False-avec une visibilité réelle de 35 m",
+    "family": "serie-vitesse-route-80",
     "photo": "lot03-p069"
   },
   {
@@ -13204,7 +13225,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 80 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-3-True-par temps sec avec bonne visibilité"
+    "family": "serie-vitesse-route-80"
   },
   {
     "id": "q755",
@@ -13241,7 +13262,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 80 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-3-True-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-route-80",
     "photo": "pluie"
   },
   {
@@ -13279,7 +13300,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-3-True-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-route-80"
   },
   {
     "id": "q759",
@@ -13316,7 +13337,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-4-False-par temps sec avec bonne visibilité"
+    "family": "serie-vitesse-agglomeration"
   },
   {
     "id": "q761",
@@ -13353,7 +13374,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-4-False-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-agglomeration",
     "photo": "v7-05"
   },
   {
@@ -13391,7 +13412,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-4-False-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-agglomeration"
   },
   {
     "id": "q765",
@@ -13428,7 +13449,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-4-True-par temps sec avec bonne visibilité"
+    "family": "serie-vitesse-agglomeration"
   },
   {
     "id": "q767",
@@ -13465,7 +13486,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-4-True-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-agglomeration",
     "photo": "v7-05"
   },
   {
@@ -13503,7 +13524,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-4-True-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-agglomeration"
   },
   {
     "id": "q771",
@@ -13540,7 +13561,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 110 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-5-False-par temps sec avec bonne visibilité",
+    "family": "serie-vitesse-autoroute-110",
     "photo": "lot04-p055"
   },
   {
@@ -13578,7 +13599,7 @@
       3
     ],
     "explanation": "Sur une autoroute dont la limite habituelle est inférieure à 130 km/h, la pluie abaisse le maximum à 100 km/h. Il peut être nécessaire de rouler moins vite selon les dangers (R413-2).",
-    "family": "limite-5-False-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-autoroute-110",
     "photo": "v6b07"
   },
   {
@@ -13616,7 +13637,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-5-False-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-autoroute-110"
   },
   {
     "id": "q777",
@@ -13653,7 +13674,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 100 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-5-True-par temps sec avec bonne visibilité",
+    "family": "serie-vitesse-autoroute-110",
     "photo": "autoroute"
   },
   {
@@ -13691,7 +13712,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 100 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-5-True-sous la pluie, avec une visibilité supérieure à 50 m",
+    "family": "serie-vitesse-autoroute-110",
     "photo": "v6b07"
   },
   {
@@ -13729,7 +13750,7 @@
       0
     ],
     "explanation": "Dans les conditions précisées, le maximum réglementaire est 50 km/h. Il peut être nécessaire de rouler moins vite selon les dangers.",
-    "family": "limite-5-True-avec une visibilité réelle de 35 m"
+    "family": "serie-vitesse-autoroute-110"
   },
   {
     "id": "q783",
@@ -13765,7 +13786,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 20/3,6. En deux secondes, cela représente environ 11 m.",
-    "family": "distance-20"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q785",
@@ -13840,7 +13861,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 30/3,6. En deux secondes, cela représente environ 17 m.",
-    "family": "distance-30"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q789",
@@ -13916,7 +13937,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 40/3,6. En deux secondes, cela représente environ 22 m.",
-    "family": "distance-40"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q793",
@@ -13992,7 +14013,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 45/3,6. En deux secondes, cela représente environ 25 m.",
-    "family": "distance-45"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q797",
@@ -14066,7 +14087,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 50/3,6. En deux secondes, cela représente environ 28 m.",
-    "family": "distance-50"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q801",
@@ -14141,7 +14162,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 60/3,6. En deux secondes, cela représente environ 33 m.",
-    "family": "distance-60"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q805",
@@ -14218,7 +14239,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 70/3,6. En deux secondes, cela représente environ 39 m.",
-    "family": "distance-70"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q809",
@@ -14292,7 +14313,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 80/3,6. En deux secondes, cela représente environ 44 m.",
-    "family": "distance-80"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q813",
@@ -14311,7 +14332,7 @@
     ],
     "explanation": "Sous la pluie, une autoroute normalement limitée à 130 passe à 110 km/h. Une limitation inférieure ou la visibilité peut imposer moins.",
     "source": "R412-12 ; R413-2 ; R413-4",
-    "family": "v6-v6b07-49"
+    "family": "serie-vitesse-autoroute-130"
   },
   {
     "id": "q814",
@@ -14366,7 +14387,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 90/3,6. En deux secondes, cela représente environ 50 m.",
-    "family": "distance-90"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q817",
@@ -14442,7 +14463,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 100/3,6. En deux secondes, cela représente environ 56 m.",
-    "family": "distance-100"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q821",
@@ -14518,7 +14539,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 110/3,6. En deux secondes, cela représente environ 61 m.",
-    "family": "distance-110"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q825",
@@ -14595,7 +14616,7 @@
       0
     ],
     "explanation": "Vitesse en m/s = 130/3,6. En deux secondes, cela représente environ 72 m.",
-    "family": "distance-130"
+    "family": "serie-deux-secondes"
   },
   {
     "id": "q829",
@@ -14670,7 +14691,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 5 ÷ 4 = 1,25 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-30"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q833",
@@ -14686,7 +14707,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 9 ÷ 4 = 2,25 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-40"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q834",
@@ -14702,7 +14723,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 11 ÷ 4 = 2,75 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-45"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q835",
@@ -14718,7 +14739,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 14 ÷ 4 = 3,5 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-50"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q836",
@@ -14734,7 +14755,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 20 ÷ 4 = 5 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-60"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q837",
@@ -14750,7 +14771,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 27 ÷ 4 = 6,75 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-70"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q838",
@@ -14766,7 +14787,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 35 ÷ 4 = 8,75 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-80"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q839",
@@ -14782,7 +14803,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 45 ÷ 4 = 11,25 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-90"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q840",
@@ -14798,7 +14819,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 55 ÷ 4 = 13,75 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-100"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q841",
@@ -14814,7 +14835,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 67 ÷ 4 = 16,75 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-110"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q842",
@@ -14830,7 +14851,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 79 ÷ 4 = 19,75 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-120"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q843",
@@ -14846,7 +14867,7 @@
       0
     ],
     "explanation": "À décélération constante, la distance de freinage varie comme le carré de la vitesse. Avec la valeur initiale arrondie, 93 ÷ 4 = 23,25 m. Cette estimation n’est pas une distance garantie sur route réelle ; elle ne comprend pas la réaction.",
-    "family": "freinage-130"
+    "family": "serie-freinage-theorique"
   },
   {
     "id": "q844",
@@ -15702,7 +15723,7 @@
       0
     ],
     "explanation": "Le trottoir doit rester libre. Le motif de commodité ne crée pas d’exception. Qualification : très gênant.",
-    "family": "parking-0"
+    "family": "serie-qualification-stationnement"
   },
   {
     "id": "q889",
@@ -15757,7 +15778,7 @@
       0
     ],
     "explanation": "La piste doit rester disponible pour les cycles. Le motif de commodité ne crée pas d’exception. Qualification : très gênant.",
-    "family": "parking-1",
+    "family": "serie-qualification-stationnement",
     "photo": "lot03-p100"
   },
   {
@@ -15814,7 +15835,7 @@
       0
     ],
     "explanation": "Le passage doit rester accessible. Le motif de commodité ne crée pas d’exception. Qualification : très gênant.",
-    "family": "parking-2",
+    "family": "serie-qualification-stationnement",
     "photo": "v7-01"
   },
   {
@@ -15871,7 +15892,7 @@
       0
     ],
     "explanation": "La place est réservée aux personnes autorisées. Le motif de commodité ne crée pas d’exception. Qualification : très gênant.",
-    "family": "parking-3"
+    "family": "serie-qualification-stationnement"
   },
   {
     "id": "q898",
@@ -15927,7 +15948,7 @@
       0
     ],
     "explanation": "Le stationnement en double file est gênant. Le motif de commodité ne crée pas d’exception. Qualification : gênant.",
-    "family": "parking-4"
+    "family": "serie-qualification-stationnement"
   },
   {
     "id": "q901",
@@ -15983,7 +16004,7 @@
       0
     ],
     "explanation": "L’accès doit rester libre. Le motif de commodité ne crée pas d’exception. Qualification : gênant.",
-    "family": "parking-5"
+    "family": "serie-qualification-stationnement"
   },
   {
     "id": "q904",
@@ -16039,7 +16060,7 @@
       0
     ],
     "explanation": "Le stationnement dangereux est interdit. Le motif de commodité ne crée pas d’exception. Qualification : dangereux.",
-    "family": "parking-6"
+    "family": "serie-qualification-stationnement"
   },
   {
     "id": "q907",
@@ -16095,7 +16116,7 @@
       0
     ],
     "explanation": "Le stationnement est interdit à moins de cinq mètres en amont dans cette situation. Le motif de commodité ne crée pas d’exception. Qualification : très gênant.",
-    "family": "parking-7",
+    "family": "serie-qualification-stationnement",
     "photo": "v7-01"
   },
   {
@@ -16208,7 +16229,7 @@
       0
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-2"
+    "family": "serie-siege-enfant-moins-10"
   },
   {
     "id": "q916",
@@ -16244,7 +16265,7 @@
       0
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-3"
+    "family": "serie-siege-enfant-moins-10"
   },
   {
     "id": "q918",
@@ -16280,7 +16301,7 @@
       0
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-4"
+    "family": "serie-siege-enfant-moins-10"
   },
   {
     "id": "q920",
@@ -16316,7 +16337,7 @@
       0
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-5"
+    "family": "serie-siege-enfant-moins-10"
   },
   {
     "id": "q922",
@@ -16352,7 +16373,7 @@
       0
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-6"
+    "family": "serie-siege-enfant-moins-10"
   },
   {
     "id": "q924",
@@ -16388,7 +16409,7 @@
       0
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-7"
+    "family": "serie-siege-enfant-moins-10"
   },
   {
     "id": "q926",
@@ -16424,7 +16445,7 @@
       0
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-8"
+    "family": "serie-siege-enfant-moins-10"
   },
   {
     "id": "q928",
@@ -16458,7 +16479,7 @@
       0
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-9"
+    "family": "serie-siege-enfant-moins-10"
   },
   {
     "id": "q930",
@@ -16493,7 +16514,7 @@
       1
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-10"
+    "family": "serie-siege-enfant-10-plus"
   },
   {
     "id": "q932",
@@ -16527,7 +16548,7 @@
       1
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-11"
+    "family": "serie-siege-enfant-10-plus"
   },
   {
     "id": "q934",
@@ -16561,7 +16582,7 @@
       1
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-12"
+    "family": "serie-siege-enfant-10-plus"
   },
   {
     "id": "q936",
@@ -16596,7 +16617,7 @@
       1
     ],
     "explanation": "En dessous de 10 ans, un système de retenue homologué adapté est normalement nécessaire. À partir de 10 ans, la ceinture adaptée est obligatoire. La longueur du trajet ne change pas cette obligation.",
-    "family": "enfant-13"
+    "family": "serie-siege-enfant-10-plus"
   },
   {
     "id": "q938",
@@ -16920,7 +16941,7 @@
     "id": "q955",
     "theme": "Route et conditions difficiles",
     "scene": "",
-    "text": "Le brouillard réduit la visibilité réelle à 35 m. Je circule sur une route normalement limitée à 80 km/h.",
+    "text": "Le brouillard réduit la visibilité réelle à 35 m. Je circule sur une route normalement limitée à 80 km/h. Quelles propositions sont exactes ?",
     "options": [
       "La vitesse maximale est de 50 km/h, sauf limite inférieure.",
       "Je peux devoir rouler à moins de 50 km/h selon la distance visible.",
@@ -16991,7 +17012,7 @@
     "id": "q959",
     "theme": "Route et conditions difficiles",
     "scene": "",
-    "text": "Je dois rejoindre une voie à droite. Un véhicule est visible dans mon rétroviseur et sa vitesse augmente.",
+    "text": "Je dois rejoindre une voie à droite. Un véhicule est visible dans mon rétroviseur et sa vitesse augmente. Quelles propositions sont exactes ?",
     "options": [
       "J'évalue la vitesse relative avant de me rabattre.",
       "Je contrôle l'angle mort du côté droit.",
@@ -17027,7 +17048,7 @@
     "id": "q961",
     "theme": "Route et conditions difficiles",
     "scene": "",
-    "text": "Dans un tunnel, des balises bleues sont espacées régulièrement et des panneaux indiquent une distance minimale spécifique.",
+    "text": "Dans un tunnel, des balises bleues sont espacées régulièrement et des panneaux indiquent une distance minimale spécifique. Quelles propositions sont exactes ?",
     "options": [
       "Je respecte les indications particulières du tunnel.",
       "J'augmente ma distance si la situation l'exige.",
@@ -17045,7 +17066,7 @@
     "id": "q962",
     "theme": "Signalisation",
     "scene": "",
-    "text": "Une croix rouge lumineuse s'allume au-dessus de ma voie dans un tunnel. Une flèche verte est visible au-dessus d'une autre voie.",
+    "text": "Une croix rouge lumineuse s'allume au-dessus de ma voie dans un tunnel. Une flèche verte est visible au-dessus d'une autre voie. Quelle proposition est exacte ?",
     "options": [
       "Je rejoins une voie autorisée dès que je peux le faire sans danger.",
       "Je reste sur ma voie jusqu'à la prochaine croix rouge.",
@@ -17077,7 +17098,7 @@
     "id": "q964",
     "theme": "Signalisation",
     "scene": "",
-    "text": "Un panneau annonce un rétrécissement par la droite. La route comporte deux voies dans mon sens et je circule sur la voie de droite qui va disparaître.",
+    "text": "Un panneau annonce un rétrécissement par la droite. La route comporte deux voies dans mon sens et je circule sur la voie de droite qui va disparaître. Quelles propositions sont exactes ?",
     "options": [
       "Je prépare mon rabattement et contrôle la voie de gauche.",
       "Je ne force pas la priorité sur la voie que je souhaite rejoindre.",
@@ -17112,7 +17133,7 @@
     "id": "q966",
     "theme": "Signalisation",
     "scene": "",
-    "text": "Un panneau de fin de toutes les interdictions précédemment signalées concernant les véhicules en mouvement est rencontré. Je suis hors agglomération sur une route normalement limitée à 80 km/h.",
+    "text": "Un panneau de fin de toutes les interdictions précédemment signalées concernant les véhicules en mouvement est rencontré. Je suis hors agglomération sur une route normalement limitée à 80 km/h. Quelle proposition est exacte ?",
     "options": [
       "La règle générale de 80 km/h reste applicable si aucune autre prescription ne s'applique.",
       "La vitesse maximale devient 90 km/h dans tous les cas.",
@@ -17122,13 +17143,14 @@
       0
     ],
     "explanation": "La fin des interdictions signalées ne supprime pas les règles générales ou celles liées au permis et aux conditions.",
-    "family": "unique4-966"
+    "family": "unique4-966",
+    "photo": "lot06-f285"
   },
   {
     "id": "q967",
     "theme": "Circulation et priorités",
     "scene": "",
-    "text": "Je tourne à droite au feu vert. Un piéton traverse régulièrement la rue que je rejoins.",
+    "text": "Je tourne à droite au feu vert. Un piéton traverse régulièrement la rue que je rejoins. Quelles propositions sont exactes ?",
     "options": [
       "Je lui cède le passage.",
       "Je contrôle l'angle mort droit si une piste cyclable est présente.",
@@ -17146,7 +17168,7 @@
     "id": "q968",
     "theme": "Circulation et priorités",
     "scene": "",
-    "text": "Je quitte une aire de stationnement et tourne à gauche sur une route sans panneau de priorité. Une voiture arrive depuis ma gauche.",
+    "text": "Je quitte une aire de stationnement et tourne à gauche sur une route sans panneau de priorité. Une voiture arrive depuis ma gauche. Quelle proposition est exacte ?",
     "options": [
       "Je lui cède le passage car je débouche d'une aire de stationnement.",
       "Elle me cède le passage selon la priorité à droite.",
@@ -17163,7 +17185,7 @@
     "id": "q969",
     "theme": "Circulation et priorités",
     "scene": "",
-    "text": "Sur une autoroute à trois voies, je conduis un ensemble voiture-remorque de plus de 7 m de longueur. Je ne prépare ni sortie ni changement de direction.",
+    "text": "Sur une autoroute à trois voies, je conduis un ensemble voiture-remorque de plus de 7 m de longueur. Je ne prépare ni sortie ni changement de direction. Quelle proposition est exacte ?",
     "options": [
       "Je ne peux normalement utiliser que les deux voies les plus à droite ouvertes à la circulation générale.",
       "Je peux dépasser sur les trois voies si le PTAC de ma voiture est inférieur à 3,5 t.",
@@ -17195,7 +17217,7 @@
     "id": "q971",
     "theme": "Circulation et priorités",
     "scene": "",
-    "text": "Sur une route à plusieurs voies de même sens, le trafic s'établit en files ininterrompues. Ma file de droite avance plus vite que celle de gauche.",
+    "text": "Sur une route à plusieurs voies de même sens, le trafic s'établit en files ininterrompues. Ma file de droite avance plus vite que celle de gauche. Quelles propositions sont exactes ?",
     "options": [
       "Le fait que ma file avance plus vite n'est pas assimilé à un dépassement dans ces conditions.",
       "Je respecte les distances et reste vigilant aux changements de voie.",
@@ -17213,7 +17235,7 @@
     "id": "q972",
     "theme": "Autres usagers",
     "scene": "",
-    "text": "En préparant un virage à droite, je vois un cycliste dans le miroir. Une seconde plus tard, il disparaît du champ du miroir.",
+    "text": "En préparant un virage à droite, je vois un cycliste dans le miroir. Une seconde plus tard, il disparaît du champ du miroir. Quelle proposition est exacte ?",
     "options": [
       "Je dois contrôler l'angle mort avant de tourner.",
       "Il est forcément passé devant ma voiture.",
@@ -17229,7 +17251,7 @@
     "id": "q973",
     "theme": "Autres usagers",
     "scene": "",
-    "text": "Une personne en fauteuil roulant s'engage régulièrement sur un passage piéton.",
+    "text": "Une personne en fauteuil roulant s'engage régulièrement sur un passage piéton. Quelles propositions sont exactes ?",
     "options": [
       "Je lui cède le passage comme à un piéton.",
       "Je m'arrête si nécessaire pour la laisser traverser.",
@@ -17247,7 +17269,7 @@
     "id": "q974",
     "theme": "Autres usagers",
     "scene": "",
-    "text": "Hors agglomération, je veux dépasser un cycliste. Une ligne continue sépare les deux sens et je dispose de visibilité.",
+    "text": "Hors agglomération, je veux dépasser un cycliste. Une ligne continue sépare les deux sens et je dispose de visibilité. Quelles propositions sont exactes ?",
     "options": [
       "Le chevauchement de la ligne peut être autorisé pour le dépassement d'un cycle si toutes les conditions sont réunies.",
       "L'écart latéral minimal est de 1,50 m.",
@@ -17282,7 +17304,7 @@
     "id": "q976",
     "theme": "Conducteur et risques",
     "scene": "",
-    "text": "Après avoir consommé de l'alcool, je me sens plus confiant au volant.",
+    "text": "Après avoir consommé de l'alcool, je me sens plus confiant au volant. Quelles propositions sont exactes ?",
     "options": [
       "Le sentiment de confiance peut augmenter alors que le jugement se dégrade.",
       "Les temps de réaction peuvent s'allonger.",
@@ -17365,7 +17387,7 @@
     "id": "q981",
     "theme": "Véhicule et équipements",
     "scene": "",
-    "text": "Je stationne une voiture à boîte manuelle en pente, moteur arrêté.",
+    "text": "Je stationne une voiture à boîte manuelle en pente, moteur arrêté. Quelles propositions sont exactes ?",
     "options": [
       "J'utilise le frein de stationnement.",
       "Je peux engager un rapport adapté comme précaution supplémentaire.",
@@ -17401,7 +17423,7 @@
     "id": "q983",
     "theme": "Véhicule et équipements",
     "scene": "",
-    "text": "Sur un même essieu, un pneu est nettement sous-gonflé par rapport à l'autre.",
+    "text": "Sur un même essieu, un pneu est nettement sous-gonflé par rapport à l'autre. Quelles propositions sont exactes ?",
     "options": [
       "Le comportement au freinage peut devenir dissymétrique.",
       "Je vérifie la pression à froid selon les indications du constructeur.",
@@ -17435,7 +17457,7 @@
     "id": "q985",
     "theme": "Passagers et installation",
     "scene": "",
-    "text": "Une voiture possède des airbags frontaux. Un passager adulte est installé à l'avant.",
+    "text": "Une voiture possède des airbags frontaux. Un passager adulte est installé à l'avant. Quelles propositions sont exactes ?",
     "options": [
       "La ceinture reste obligatoire en l'absence d'exemption.",
       "L'airbag complète la retenue assurée par la ceinture.",
@@ -17470,7 +17492,7 @@
     "id": "q987",
     "theme": "Passagers et installation",
     "scene": "",
-    "text": "J'envisage l'achat d'un siège enfant d'occasion dont l'historique est inconnu.",
+    "text": "J'envisage l'achat d'un siège enfant d'occasion dont l'historique est inconnu. Quelles propositions sont exactes ?",
     "options": [
       "Je vérifie son homologation et sa compatibilité avec l'enfant et le véhicule.",
       "Je vérifie qu'il n'a pas subi de choc et qu'il est complet.",
@@ -17570,7 +17592,7 @@
     "id": "q993",
     "theme": "Écoconduite",
     "scene": "",
-    "text": "Je souhaite diminuer la consommation de ma voiture sans modifier mon véhicule.",
+    "text": "Je souhaite diminuer la consommation de ma voiture sans modifier mon véhicule. Quelles propositions sont exactes ?",
     "options": [
       "Je vérifie la pression des pneus selon les préconisations.",
       "J'entretiens le véhicule conformément aux recommandations.",
@@ -17588,7 +17610,7 @@
     "id": "q994",
     "theme": "Écoconduite",
     "scene": "",
-    "text": "Deux personnes doivent se rendre à la même destination et peuvent effectuer le trajet ensemble, dans les mêmes conditions.",
+    "text": "Deux personnes doivent se rendre à la même destination et peuvent effectuer le trajet ensemble, dans les mêmes conditions. Quelle proposition est exacte ?",
     "options": [
       "Utiliser une seule voiture peut réduire le nombre de véhicules et la consommation totale par rapport à deux trajets séparés.",
       "Deux voitures consommeront nécessairement moins car chacune sera moins chargée.",
@@ -17630,7 +17652,8 @@
       0
     ],
     "explanation": "Le permis B couvre normalement les véhicules dont le PTAC ne dépasse pas 3,5 tonnes ; des dispositions particulières concernent certains véhicules ou ensembles.",
-    "family": "unique4-996"
+    "family": "unique4-996",
+    "photo": "lot06-f312"
   },
   {
     "id": "q997",
@@ -17652,7 +17675,7 @@
     "id": "q998",
     "theme": "Arrêt et stationnement",
     "scene": "",
-    "text": "Un panneau autorise le stationnement avec disque pour une durée maximale donnée. Le trottoir voisin n'est pas aménagé pour stationner.",
+    "text": "Un panneau autorise le stationnement avec disque pour une durée maximale donnée. Le trottoir voisin n'est pas aménagé pour stationner. Quelle proposition est exacte ?",
     "options": [
       "Le disque ne m'autorise pas à me garer sur le trottoir.",
       "Le disque m'autorise à me garer sur le trottoir si je laisse suffisamment d'espace.",
@@ -17668,7 +17691,7 @@
     "id": "q999",
     "theme": "Route et conditions difficiles",
     "scene": "",
-    "text": "De nuit, sans éclairage public, je roule à 90 km/h et suppose un temps de réaction d'une seconde. Je distingue un obstacle à 50 m.",
+    "text": "De nuit, sans éclairage public, je roule à 90 km/h et suppose un temps de réaction d'une seconde. Je distingue un obstacle à 50 m. Quelles propositions sont exactes ?",
     "options": [
       "Je parcours environ 25 m avant de commencer à freiner.",
       "Il reste environ 25 m pour freiner si je veux éviter l'obstacle.",
@@ -17687,7 +17710,7 @@
     "id": "q1000",
     "theme": "Vitesse et distances",
     "scene": "",
-    "text": "Je roule à 108 km/h avec un écart de 60 m derrière le véhicule précédent. La chaussée devient glissante.",
+    "text": "Je roule à 108 km/h avec un écart de 60 m derrière le véhicule précédent. La chaussée devient glissante. Quelles propositions sont exactes ?",
     "options": [
       "Cet écart correspond à environ deux secondes.",
       "Je peux devoir augmenter la distance au-delà de ces deux secondes.",

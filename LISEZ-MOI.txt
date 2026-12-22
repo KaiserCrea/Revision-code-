@@ -1,9 +1,6 @@
-RÉVISION CODE — V8 LOT 16 FINAL — banque 22
-1 000 questions, 300 illustrations distinctes validées, 574 questions illustrées.
-Mise à jour complète depuis le Lot 13 et son correctif. 79 nouvelles illustrations nettes depuis le Lot 13.
-62 corrections textuelles du Lot 14, correctif vocal des Lots 15-16.
-q520 : question conservée, sans illustration jusqu’à validation d’une nouvelle scène.
-Avant mise à jour, sauvegarder les résultats depuis les paramètres. Extraire tous les fichiers, copier à la racine du dépôt en conservant le dossier photos. Ne pas supprimer les données de navigation ni désinstaller l’application.
-À la fin d’une séance, rechercher la mise à jour dans Paramètres, puis activer la nouvelle version lorsqu’elle est prête. Vérifier l’accueil (V8 · lot 16 — 300 photos), les résultats et le fonctionnement hors connexion.
-Les tests indépendants de Claude sur la recette Lot 16 ont validé la migration, le cache et le moteur vocal simulé sous Chrome. Aucun test de synthèse vocale sur téléphone physique.
-Certification individuelle des sources et réécriture anti-biais restent ouvertes.
+RÉVISION CODE — V8 LOT 16 — CANDIDAT POST-AUDIT — banque 22
+1 000 questions, 305 illustrations distinctes, 583 questions illustrées.
+Candidat à auditer avant installation. Voir RAPPORT.md et les consignes de recette dans le ZIP.
+Crédits des adaptations photographiques dans les paramètres et CREDITS_PHOTOS.txt.
+Avant tout essai de mise à jour, sauvegarder les résultats depuis les paramètres. Utiliser une origine de test distincte.
+Aucun test de synthèse vocale sur téléphone physique dans cette livraison.
